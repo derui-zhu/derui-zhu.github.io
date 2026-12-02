@@ -1,271 +1,619 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Derui Zhu | Software Engineering &amp; Trustworthy AI</title>
   <meta name="description" content="Derui Zhu is an Assistant Professor of Software Engineering at RIT. Research in trustworthy AI, security and privacy, software performance, and natural language processing.">
-  <meta name="theme-color" content="#173d4b"><meta name="author" content="Derui Zhu">
+  <meta name="author" content="Derui Zhu">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#20212b" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://rit-trustse.github.io/">
-  <meta property="og:type" content="profile"><meta property="og:title" content="Derui Zhu — Academic Homepage">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Derui Zhu — Academic Homepage">
   <meta property="og:description" content="Assistant Professor at RIT. Engineering efficient, reliable, and private AI-powered software systems.">
-  <meta property="og:url" content="https://rit-trustse.github.io/"><meta property="og:image" content="https://rit-trustse.github.io/assets/derui-zhu.jpg">
-  <meta name="twitter:card" content="summary"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/styles.css"><script src="assets/main.js" defer></script>
+  <meta property="og:url" content="https://rit-trustse.github.io/">
+  <meta property="og:image" content="https://rit-trustse.github.io/assets/derui-zhu.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/crimson-pro-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/crimson-pro-latin-wght-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="assets/styles.css?v=2">
+  <script src="assets/main.js?v=2" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Derui Zhu","url":"https://rit-trustse.github.io/","image":"https://rit-trustse.github.io/assets/derui-zhu.jpg","jobTitle":"Assistant Professor","affiliation":{"@type":"CollegeOrUniversity","name":"Rochester Institute of Technology"},"email":"derui.zhu@rit.edu","sameAs":["https://scholar.google.com/citations?user=iELr97kAAAAJ","https://dblp.org/pid/203/9320","https://www.rit.edu/computing/directory/dxzvse-derui-zhu"]}</script>
 </head>
 <body id="top">
 <a class="skip-link" href="#main-content">Skip to content</a>
-<div class="page">
-  <aside class="profile" aria-label="Profile and navigation">
-    <img class="portrait" src="assets/derui-zhu.jpg" alt="Derui Zhu" width="166" height="166" fetchpriority="high">
+
+<div class="wrapper">
+
+  <!-- ====================== Profile (left column) ====================== -->
+  <header class="profile">
+    <img class="avatar" src="assets/derui-zhu.jpg" alt="Derui Zhu" width="140" height="140" fetchpriority="high">
     <p class="profile-name">Derui Zhu</p>
-    <p class="position">Assistant Professor</p>
-    <p class="institution">Department of Software Engineering<br><a href="https://www.rit.edu/computing/directory/dxzvse-derui-zhu" target="_blank" rel="noopener noreferrer">Rochester Institute of Technology</a></p>
-    <p class="location"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> Rochester, New York</p>
-    <a class="email" href="mailto:derui.zhu@rit.edu"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>derui.zhu@rit.edu</a>
-    <div class="profile-links"><a href="https://scholar.google.com/citations?user=iELr97kAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a><a href="https://dblp.org/pid/203/9320" target="_blank" rel="noopener noreferrer">DBLP ↗</a></div>
-    <nav class="section-nav" aria-label="Page sections">
-      <a href="#about" aria-current="location">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#awards">Awards</a><a href="#service">Academic service</a><a href="#contact">Contact</a>
+    <p class="profile-position">Assistant Professor</p>
+    <p class="profile-affiliation">Department of Software Engineering<br><a href="https://www.rit.edu/computing/directory/dxzvse-derui-zhu" target="_blank" rel="noopener noreferrer">Rochester Institute of Technology</a></p>
+    <p class="profile-email"><a href="mailto:derui.zhu@rit.edu">derui.zhu@rit.edu</a></p>
+    <!-- Icons: Lucide (https://lucide.dev), ISC License. -->
+    <nav class="social-icons" aria-label="Profiles">
+      <a href="https://scholar.google.com/citations?user=iELr97kAAAAJ" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>
+      </a>
+      <a href="https://dblp.org/pid/203/9320" target="_blank" rel="noopener noreferrer" title="DBLP" aria-label="DBLP">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 6 4 14"/><path d="M12 6v14"/><path d="M8 8v12"/><path d="M4 4v16"/></svg>
+      </a>
+      <a href="https://www.rit.edu/computing/directory/dxzvse-derui-zhu" target="_blank" rel="noopener noreferrer" title="RIT faculty profile" aria-label="RIT faculty profile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 18v-7"/><path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></svg>
+      </a>
     </nav>
-    <p class="side-footer">rit-trustse.github.io</p>
-  </aside>
+  </header>
+
+  <!-- ====================== Content (right column) ====================== -->
   <main id="main-content">
-    <section class="intro" id="about" aria-labelledby="page-title">
-      <p class="eyebrow">Software Engineering · Trustworthy AI</p>
+
+    <section id="about" aria-labelledby="page-title">
       <h1 id="page-title">Derui Zhu</h1>
-      <p class="lead">Engineering efficient, reliable, and private AI-powered software systems.</p>
+      <p class="tagline">Engineering efficient, reliable, and private AI-powered software systems.</p>
       <p>I am an Assistant Professor in the Department of Software Engineering at <a href="https://www.rit.edu/computing/directory/dxzvse-derui-zhu" target="_blank" rel="noopener noreferrer">Rochester Institute of Technology (RIT)</a>. My research focuses on the reliability of AI-based software systems, including large language models and agentic AI, with an emphasis on <strong>security, privacy, and system performance</strong>. I collaborate closely with Prof. Weiyi Shang and Prof. Lei Ma.</p>
       <p>I received my Ph.D. in Computer Science from the Technical University of Munich, supervised by Prof. Jens Grossklags. I previously obtained my M.Sc. from RWTH Aachen University and my B.Eng. from Harbin Institute of Technology.</p>
-      <p>Before joining RIT, I was a postdoctoral researcher in Prof. Alexander Pretschner’s group at the Technical University of Munich. My industry experience at <strong>JD.COM</strong> and <strong>Orange Business</strong> informs my interest in building AI systems that work reliably in practice.</p>
-      <aside class="opportunities" aria-labelledby="opportunities-heading">
-        <h2 id="opportunities-heading">Ph.D. opportunities &amp; collaboration</h2>
-        <p><strong>I am recruiting Ph.D. students at RIT.</strong> If you are interested in trustworthy AI and software engineering, including security, privacy, and performance, please <a href="mailto:derui.zhu@rit.edu">get in touch</a>. I also welcome research collaborations with colleagues in academia and industry.</p>
-      </aside>
-      <div class="news" id="news" aria-labelledby="news-heading"><h2 id="news-heading">News</h2>
-        <ul class="news-list">
-          <li><time datetime="2027-05">May 2027</time><span>I am co-organizing <a href="https://conf.researchr.org/home/aiperf-2027" target="_blank" rel="noopener noreferrer">AIPerf</a>, the Workshop on AI for Software Performance and Performance Engineering for AI Systems, at <strong>ICSE 2027</strong> as a <strong>Program Co-Chair</strong>.</span></li>
-          <li><time datetime="2026">2026</time><span>Our work <a href="#paper-stop-when-it-matters">Stop When It Matters</a> received an <strong>ACM Distinguished Paper Award at ASE</strong>.</span></li>
-          <li><time datetime="2026-08">Aug 2026</time><span>I participated in the <a href="https://shonan.nii.ac.jp/" target="_blank" rel="noopener noreferrer">NII Shonan Meeting</a> in Japan.</span></li>
-          <li><time datetime="2026-04">Apr 2026</time><span>I joined <strong>RIT</strong> as an Assistant Professor of Software Engineering.</span></li>
-        </ul>
-      </div>
+      <p>Before joining RIT, I was a postdoctoral researcher in Prof. Alexander Pretschner’s group at the Technical University of Munich. My industry experience at <strong>JD.COM</strong> and <strong>Orange Business</strong> strengthens my research, keeping it grounded in real-world problems and focused on building AI systems that work efficiently and reliably in practice.</p>
+      <p class="note" id="opportunities"><strong>I am recruiting Ph.D. students at RIT.</strong> If you are interested in trustworthy AI and software engineering, including security, privacy, and performance, please <a href="mailto:derui.zhu@rit.edu">get in touch</a>. I also welcome research collaborations with colleagues in academia and industry.</p>
     </section>
 
-    <section class="content-section research-section" id="research" aria-labelledby="research-heading">
+    <section id="news" aria-labelledby="news-heading">
+      <h2 id="news-heading">News</h2>
+      <ul class="spaced">
+        <li><strong>[<time datetime="2027-05">May 2027</time>]</strong> I am co-organizing <a href="https://conf.researchr.org/home/aiperf-2027" target="_blank" rel="noopener noreferrer">AIPerf</a>, the Workshop on AI for Software Performance and Performance Engineering for AI Systems, at <strong>ICSE&nbsp;2027</strong> as a <strong>Program Co-Chair</strong>.</li>
+        <li><strong>[<time datetime="2026">2026</time>]</strong> Our work <a href="#paper-stop-when-it-matters">Stop When It Matters</a> was accepted to <strong>ASE&nbsp;2026</strong> and received an <strong>ACM Distinguished Paper Award</strong>.</li>
+        <li><strong>[<time datetime="2026-08">Aug 2026</time>]</strong> I participated in the <a href="https://shonan.nii.ac.jp/" target="_blank" rel="noopener noreferrer">NII Shonan Meeting</a> in Japan.</li>
+        <li><strong>[<time datetime="2026-07">Jul 2026</time>]</strong> Our <a href="#paper-industry-llm-migration">practitioner survey on LLM-assisted software migration</a> was accepted to <strong>ESEM&nbsp;2026</strong>.</li>
+        <li><strong>[<time datetime="2026-07">Jul 2026</time>]</strong> Our paper <a href="#paper-coquir">CoQuIR</a> was accepted to <strong>ACL&nbsp;2026</strong> as an oral presentation and received an <strong>SAC Highlight Award</strong>.</li>
+        <li><strong>[<time datetime="2026-06">Jun 2026</time>]</strong> Two papers were accepted to industry tracks: <a href="#paper-depwaretrans">DepWareTrans</a> at the <strong>ASE&nbsp;2026</strong> Industry Showcase and <a href="#paper-legacyworld">LegacyWorld</a> at the <strong>ICSME&nbsp;2026</strong> Industry Track.</li>
+        <li><strong>[<time datetime="2026-04">Apr 2026</time>]</strong> Our <a href="#paper-linux-performance">empirical study of performance bugs in the Linux kernel</a> was accepted to the <strong>Journal of Systems and Software</strong>.</li>
+        <li><strong>[<time datetime="2026-04">Apr 2026</time>]</strong> Our paper <a href="#paper-ipauditor">IPAuditor</a> was published in <strong>IEEE&nbsp;TDSC</strong>.</li>
+        <li><strong>[<time datetime="2025-12">Dec 2025</time>]</strong> Our paper <a href="#paper-llm4jmh">LLM4JMH</a> was accepted to <strong>ICSE&nbsp;2026</strong>.</li>
+      </ul>
+    </section>
+
+    <section id="research" aria-labelledby="research-heading">
       <h2 id="research-heading">Research</h2>
-      <p class="research-overview">My research focuses on engineering <strong>efficient, reliable, and private AI-powered software systems</strong>. I develop methods to audit generative models for privacy and reliability, and use AI to improve software performance. These goals connect two research directions:</p>
-      <ul class="research-directions">
-        <li class="research-direction">
-          <h3>Privacy &amp; reliability of AI systems</h3>
-          <p>I study how AI systems expose sensitive data or produce unreliable behavior, using privacy auditing, behavioral analysis, and model-based testing.</p>
-          <ul class="research-work">
-            <li><strong>Privacy auditing and data protection:</strong> IPAuditor <a class="research-citation" href="#paper-ipauditor" aria-label="View IPAuditor: Privacy Violation in Data Release Using Diffusion-based Generative Models">[TDSC ’26]</a>, PrivAuditor <a class="research-citation" href="#paper-privauditor" aria-label="View PrivAuditor: Benchmarking Data Protection Vulnerabilities in LLM Adaptation Techniques">[NeurIPS ’24 · Spotlight]</a>, and DeepMemory <a class="research-citation" href="#paper-deepmemory" aria-label="View DeepMemory: Model-based Memorization Analysis of Deep Neural Language Models">[ASE ’21]</a>; data protection in vertical federated learning <a class="research-citation" href="#paper-vfl-data-protection" aria-label="View Vulnerabilities of Data Protection in Vertical Federated Learning Training: A Comprehensive Analysis">[TIFS ’24]</a> <a class="research-citation" href="#paper-vfl-randomness" aria-label="View Exploiting Internal Randomness for Privacy in Vertical Federated Learning">[ESORICS ’24]</a>.</li>
-            <li><strong>Hallucination detection and safeguards:</strong> HD-NDEs <a class="research-citation" href="#paper-hd-ndes" aria-label="View HD-NDEs: Neural Differential Equations for Hallucination Detection in LLMs">[ACL ’25]</a>, PoLLMgraph <a class="research-citation" href="#paper-pollmgraph" aria-label="View PoLLMgraph: Unraveling Hallucinations in Large Language Models via State Transition Dynamics">[NAACL ’24]</a>, reference-free detection for vision-language models <a class="research-citation" href="#paper-reference-free" aria-label="View Reference-free Hallucination Detection for Large Vision-Language Models">[EMNLP ’24]</a>, and internal activation revision <a class="research-citation" href="#paper-internal-activation" aria-label="View Internal Activation Revision: Safeguarding Vision Language Models without Parameter Update">[AAAI ’25]</a>.</li>
-            <li><strong>Model-based analysis and testing:</strong> LUNA <a class="research-citation" href="#paper-luna" aria-label="View LUNA: A Model-Based Universal Analysis Framework for Large Language Models">[TSE ’24]</a>, neural episodic control with state abstraction <a class="research-citation" href="#paper-episodic-control" aria-label="View Neural Episodic Control with State Abstraction">[ICLR ’23 · Spotlight]</a>, and generative model-based testing <a class="research-citation" href="#paper-generative-testing" aria-label="View Generative Model-Based Testing on Decision-Making Policies">[ASE ’23]</a>.</li>
-          </ul>
-        </li>
-        <li class="research-direction">
-          <h3>AI for software performance</h3>
-          <p>I combine LLM-based code generation and automated microbenchmarking with empirical analysis of performance bugs to improve software efficiency and detect regressions reliably.</p>
-          <ul class="research-work">
-            <li><strong>Efficient code generation:</strong> LLM-as-a-Critique <a class="research-citation" href="#paper-llm-as-a-critique" aria-label="View More Than Just Functional: LLM-as-a-Critique for Efficient Code Generation">[NeurIPS ’25]</a>.</li>
-            <li><strong>Performance testing and analysis:</strong> Stop When It Matters <a class="research-citation" href="#paper-stop-when-it-matters" aria-label="View Stop When It Matters: Detectability-Guided Microbenchmarking for Performance Regression Testing">[ASE ’26]</a> and LLM4JMH <a class="research-citation" href="#paper-llm4jmh" aria-label="View LLM4JMH: Studying the Use of LLMs for Generating Java Performance Microbenchmarks">[ICSE ’26]</a>; an empirical study of performance bugs in the Linux kernel <a class="research-citation" href="#paper-linux-performance" aria-label="View Demystifying performance bugs in large-scale infrastructure software: A comprehensive study on distribution, root causes, and detection in the Linux kernel">[JSS ’26]</a>.</li>
-          </ul>
-        </li>
+      <p>My research focuses on engineering <strong>efficient, reliable, and private AI-powered software systems</strong>. I develop methods to audit generative models for privacy and reliability, and use AI to improve software performance. These goals connect two research directions:</p>
+
+      <h3>Privacy &amp; reliability of AI systems</h3>
+      <p class="indent">I study how AI systems expose sensitive data or produce unreliable behavior, using privacy auditing, behavioral analysis, and model-based testing.</p>
+      <ul class="spaced">
+        <li><strong>Privacy auditing and data protection:</strong> IPAuditor <a aria-label="View IPAuditor: Privacy Violation in Data Release Using Diffusion-based Generative Models" class="cite" href="#paper-ipauditor">[TDSC ’26]</a>, PrivAuditor <a aria-label="View PrivAuditor: Benchmarking Data Protection Vulnerabilities in LLM Adaptation Techniques" class="cite" href="#paper-privauditor">[NeurIPS ’24 · Spotlight]</a>, and DeepMemory <a aria-label="View DeepMemory: Model-based Memorization Analysis of Deep Neural Language Models" class="cite" href="#paper-deepmemory">[ASE ’21]</a>; data protection in vertical federated learning <a aria-label="View Vulnerabilities of Data Protection in Vertical Federated Learning Training: A Comprehensive Analysis" class="cite" href="#paper-vfl-data-protection">[TIFS ’24]</a> <a aria-label="View Exploiting Internal Randomness for Privacy in Vertical Federated Learning" class="cite" href="#paper-vfl-randomness">[ESORICS ’24]</a>.</li>
+        <li><strong>Hallucination detection and safeguards:</strong> HD-NDEs <a aria-label="View HD-NDEs: Neural Differential Equations for Hallucination Detection in LLMs" class="cite" href="#paper-hd-ndes">[ACL ’25]</a>, PoLLMgraph <a aria-label="View PoLLMgraph: Unraveling Hallucinations in Large Language Models via State Transition Dynamics" class="cite" href="#paper-pollmgraph">[NAACL ’24]</a>, reference-free detection for vision-language models <a aria-label="View Reference-free Hallucination Detection for Large Vision-Language Models" class="cite" href="#paper-reference-free">[EMNLP ’24]</a>, and internal activation revision <a aria-label="View Internal Activation Revision: Safeguarding Vision Language Models without Parameter Update" class="cite" href="#paper-internal-activation">[AAAI ’25]</a>.</li>
+        <li><strong>Model-based analysis and testing:</strong> LUNA <a aria-label="View LUNA: A Model-Based Universal Analysis Framework for Large Language Models" class="cite" href="#paper-luna">[TSE ’24]</a>, neural episodic control with state abstraction <a aria-label="View Neural Episodic Control with State Abstraction" class="cite" href="#paper-episodic-control">[ICLR ’23 · Spotlight]</a>, and generative model-based testing <a aria-label="View Generative Model-Based Testing on Decision-Making Policies" class="cite" href="#paper-generative-testing">[ASE ’23]</a>.</li>
+      </ul>
+
+      <h3>AI for software performance</h3>
+      <p class="indent">I combine LLM-based code generation and automated microbenchmarking with empirical analysis of performance bugs to improve software efficiency and detect regressions reliably.</p>
+      <ul class="spaced">
+        <li><strong>Efficient code generation:</strong> LLM-as-a-Critique <a aria-label="View More Than Just Functional: LLM-as-a-Critique for Efficient Code Generation" class="cite" href="#paper-llm-as-a-critique">[NeurIPS ’25]</a>.</li>
+        <li><strong>Performance testing and analysis:</strong> Stop When It Matters <a aria-label="View Stop When It Matters: Detectability-Guided Microbenchmarking for Performance Regression Testing" class="cite" href="#paper-stop-when-it-matters">[ASE ’26]</a> and LLM4JMH <a aria-label="View LLM4JMH: Studying the Use of LLMs for Generating Java Performance Microbenchmarks" class="cite" href="#paper-llm4jmh">[ICSE ’26]</a>; an empirical study of performance bugs in the Linux kernel <a aria-label="View Demystifying performance bugs in large-scale infrastructure software: A comprehensive study on distribution, root causes, and detection in the Linux kernel" class="cite" href="#paper-linux-performance">[JSS ’26]</a>.</li>
       </ul>
     </section>
 
-    <section class="content-section" id="publications" aria-labelledby="publications-heading">
-      <div class="section-heading"><h2 id="publications-heading">Publications</h2><a class="text-link" href="https://scholar.google.com/citations?user=iELr97kAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a></div>
-      <p class="ranking-note">Venue rankings: <a href="https://www.ccf.org.cn/Academic_Evaluation/By_category/" target="_blank" rel="noopener noreferrer">CCF 2026</a> and <a href="https://portal.core.edu.au/conf-ranks/?by=all&amp;page=1&amp;search=&amp;sort=arank&amp;source=CORE2023" target="_blank" rel="noopener noreferrer">CORE 2023</a>. For Findings and industry-track papers, rankings refer to the corresponding parent conference.</p>
-      <div class="publication-toolbar js-only">
-        <div class="publication-tabs" role="group" aria-label="Publication selection"><button type="button" class="filter-button" data-filter="selected" aria-pressed="true">Selected <span>12</span></button><button type="button" class="filter-button" data-filter="all" aria-pressed="false">All publications <span>24</span></button></div>
-        <div class="publication-tools"><label class="search-wrap"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="sr-only">Search publications</span><input id="publication-search" type="search" placeholder="Search papers…" autocomplete="off"></label><label><span class="sr-only">Filter by year</span><select id="publication-year" class="year-select"><option value="all">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2021</option><option>2018</option><option>2017</option></select></label></div>
+    <section id="publications" aria-labelledby="publications-heading">
+      <div class="section-head">
+        <h2 id="publications-heading">Publications</h2>
+        <span class="heading-links">[ <a href="https://scholar.google.com/citations?user=iELr97kAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a> ] [ <a href="https://dblp.org/pid/203/9320" target="_blank" rel="noopener noreferrer">DBLP</a> ]</span>
       </div>
-      <p id="publication-status" class="publication-status js-only" role="status" aria-live="polite"></p>
-      <ul class="publications-list"><li class="publication" id="paper-stop-when-it-matters" data-year="2026" data-selected="true">
-      <div class="venue-column"><span class="venue-tag">ASE<time>2026</time></span></div>
-      <article><h3><a href="https://scholar.google.com/scholar?q=%22Stop%20When%20It%20Matters%3A%20Detectability-Guided%20Microbenchmarking%20for%20Performance%20Regression%20Testing%22" target="_blank" rel="noopener noreferrer">Stop When It Matters: Detectability-Guided Microbenchmarking for Performance Regression Testing</a></h3>
-      <p class="authors">Zongxiong Chen, <strong>Derui Zhu*</strong>, Jinfu Chen, Kundi Yao, Alexander Pretschner, Weiyi Shang, Manfred Hauswirth, Sonja Schimmler</p><p class="venue">IEEE/ACM International Conference on Automated Software Engineering (ASE), 2026.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking">CCF-A</span> <span class="ranking-badge ranking-core" title="CORE 2023 venue ranking">CORE A*</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://www.cs.cit.tum.de/sse/aktuelles/article/distinguished-paper-award-at-ase/" target="_blank" rel="noopener noreferrer">Award</a><a class="paper-link" href="https://zenodo.org/records/21760554" target="_blank" rel="noopener noreferrer">Artifact</a><button class="paper-link bibtex-button js-only" type="button" data-citation="stop-when-it-matters" aria-label="BibTeX for Stop When It Matters: Detectability-Guided Microbenchmarking for Performance Regression Testing">BibTeX</button><span class="recognition"><span aria-hidden="true">✧</span> ACM Distinguished Paper Award</span></div><p class="paper-note">* Corresponding author.</p></article></li>
-<li class="publication" id="paper-coquir" data-year="2026" data-selected="false">
-      <div class="venue-column"><span class="venue-tag">ACL<time>2026</time></span></div>
-      <article><h3><a href="https://aclanthology.org/2026.acl-long.512/" target="_blank" rel="noopener noreferrer">CoQuIR: A Comprehensive Benchmark for Code Quality-Aware Information Retrieval</a></h3>
-      <p class="authors">Jiahui Geng, Fengyu Cai, Shaobo Cui, Qing Li, Liangwei Chen, Chenyang Lyu, Haonan Li, <strong>Derui Zhu</strong>, Alexander Pretschner, Heinz Koeppl, Fakhri Karray</p><p class="venue">Annual Meeting of the Association for Computational Linguistics (ACL), 2026.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking">CCF-A</span> <span class="ranking-badge ranking-core" title="CORE 2023 venue ranking">CORE A*</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://aclanthology.org/2026.acl-long.512/" target="_blank" rel="noopener noreferrer">Paper</a><a class="paper-link" href="https://aclanthology.org/2026.acl-long.512.pdf" target="_blank" rel="noopener noreferrer">PDF</a><a class="paper-link" href="https://github.com/TRUMANCFY/CoQuIR" target="_blank" rel="noopener noreferrer">Code</a><button class="paper-link bibtex-button js-only" type="button" data-citation="coquir" aria-label="BibTeX for CoQuIR: A Comprehensive Benchmark for Code Quality-Aware Information Retrieval">BibTeX</button><span class="recognition"><span aria-hidden="true">✧</span> Oral · SAC Highlight Award</span></div></article></li>
-<li class="publication" id="paper-llm4jmh" data-year="2026" data-selected="true">
-      <div class="venue-column"><span class="venue-tag">ICSE<time>2026</time></span></div>
-      <article><h3><a href="https://doi.org/10.1145/3744916.3787777" target="_blank" rel="noopener noreferrer">LLM4JMH: Studying the Use of LLMs for Generating Java Performance Microbenchmarks</a></h3>
-      <p class="authors">Zongxiong Chen, <strong>Derui Zhu*</strong>, Kundi Yao, Weiyi Shang, Jinfu Chen, Jiahui Geng, Alexander Pretschner, Jens Grossklags, Manfred Hauswirth, Sonja Schimmler</p><p class="venue">IEEE/ACM International Conference on Software Engineering (ICSE), 2026.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking">CCF-A</span> <span class="ranking-badge ranking-core" title="CORE 2023 venue ranking">CORE A*</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://doi.org/10.1145/3744916.3787777" target="_blank" rel="noopener noreferrer">Paper</a><button class="paper-link bibtex-button js-only" type="button" data-citation="llm4jmh" aria-label="BibTeX for LLM4JMH: Studying the Use of LLMs for Generating Java Performance Microbenchmarks">BibTeX</button></div><p class="paper-note">* Corresponding author.</p></article></li>
-<li class="publication" id="paper-depwaretrans" data-year="2026" data-selected="true">
-      <div class="venue-column"><span class="venue-tag">ASE<time>2026</time></span></div>
-      <article><h3><a href="https://doi.org/10.1145/3832783.3834505" target="_blank" rel="noopener noreferrer">DepWareTrans: Dependency-Aware Incremental Repository Migration across Co-executable Languages</a></h3>
-      <p class="authors">Sivajeet Chand, Alexander Pretschner, Steve Haupt, <strong>Derui Zhu</strong>, Sushant Kumar Pandey</p><p class="venue">IEEE/ACM International Conference on Automated Software Engineering (ASE), Industry Showcase, 2026.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 parent-conference ranking (Industry Showcase)">CCF-A</span> <span class="ranking-badge ranking-core" title="CORE 2023 parent-conference ranking (Industry Showcase)">CORE A*</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://doi.org/10.1145/3832783.3834505" target="_blank" rel="noopener noreferrer">Paper</a><a class="paper-link" href="https://arxiv.org/abs/2608.14128" target="_blank" rel="noopener noreferrer">Preprint</a><button class="paper-link bibtex-button js-only" type="button" data-citation="depwaretrans" aria-label="BibTeX for DepWareTrans: Dependency-Aware Incremental Repository Migration across Co-executable Languages">BibTeX</button></div></article></li>
-<li class="publication" id="paper-industry-llm-migration" data-year="2026" data-selected="false">
-      <div class="venue-column"><span class="venue-tag">ESEM<time>2026</time></span></div>
-      <article><h3><a href="https://doi.org/10.4230/LIPIcs.ESEM.2026.85" target="_blank" rel="noopener noreferrer">Why Industry Migrates and When It Trusts LLMs: A Practitioner Survey on LLM-Assisted Software Migration</a></h3>
-      <p class="authors">Sivajeet Chand, Gedeon Lenz, Patrick Funke, <strong>Derui Zhu</strong>, Alexander Pretschner</p><p class="venue">International Symposium on Empirical Software Engineering and Measurement (ESEM), 2026.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking">CCF-B</span> <span class="ranking-badge ranking-core" title="CORE 2023 venue ranking">CORE A</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://doi.org/10.4230/LIPIcs.ESEM.2026.85" target="_blank" rel="noopener noreferrer">Paper</a><button class="paper-link bibtex-button js-only" type="button" data-citation="industry-llm-migration" aria-label="BibTeX for Why Industry Migrates and When It Trusts LLMs: A Practitioner Survey on LLM-Assisted Software Migration">BibTeX</button></div></article></li>
-<li class="publication" id="paper-legacyworld" data-year="2026" data-selected="false">
-      <div class="venue-column"><span class="venue-tag">ICSME<time>2026</time></span></div>
-      <article><h3><a href="https://conf.researchr.org/details/icsme-2026/icsme-2026-industry-track/9/LegacyWorld-Atomicity-Aware-Evaluation-of-GUI-Agents-for-Legacy-Workflows" target="_blank" rel="noopener noreferrer">LegacyWorld: Atomicity-Aware Evaluation of GUI Agents for Legacy Workflows</a></h3>
-      <p class="authors">Thilo Reintjes, Sivajeet Chand, <strong>Derui Zhu</strong>, Sushant Kumar Pandey, Alexander Pretschner</p><p class="venue">IEEE International Conference on Software Maintenance and Evolution (ICSME), Industry Track, 2026.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 parent-conference ranking (Industry Track)">CCF-B</span> <span class="ranking-badge ranking-core" title="CORE 2023 parent-conference ranking (Industry Track)">CORE A</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://conf.researchr.org/details/icsme-2026/icsme-2026-industry-track/9/LegacyWorld-Atomicity-Aware-Evaluation-of-GUI-Agents-for-Legacy-Workflows" target="_blank" rel="noopener noreferrer">Paper</a><a class="paper-link" href="https://arxiv.org/abs/2608.14131" target="_blank" rel="noopener noreferrer">Preprint</a><button class="paper-link bibtex-button js-only" type="button" data-citation="legacyworld" aria-label="BibTeX for LegacyWorld: Atomicity-Aware Evaluation of GUI Agents for Legacy Workflows">BibTeX</button></div></article></li>
-<li class="publication" id="paper-ipauditor" data-year="2026" data-selected="true">
-      <div class="venue-column"><span class="venue-tag">TDSC<time>2026</time></span></div>
-      <article><h3><a href="https://cispa.de/en/research/publications/213087-ipauditor-privacy-violation-in-data-release-using-diffusion-based-generative-models" target="_blank" rel="noopener noreferrer">IPAuditor: Privacy Violation in Data Release Using Diffusion-based Generative Models</a></h3>
-      <p class="authors"><strong>Derui Zhu</strong>, Dingfan Chen, Jens Grossklags, Lei Ma, Mario Fritz</p><p class="venue">IEEE Transactions on Dependable and Secure Computing, 2026.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking">CCF-A</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://cispa.de/en/research/publications/213087-ipauditor-privacy-violation-in-data-release-using-diffusion-based-generative-models" target="_blank" rel="noopener noreferrer">Publication</a><button class="paper-link bibtex-button js-only" type="button" data-citation="ipauditor" aria-label="BibTeX for IPAuditor: Privacy Violation in Data Release Using Diffusion-based Generative Models">BibTeX</button></div></article></li>
-<li class="publication" id="paper-linux-performance" data-year="2026" data-selected="false">
-      <div class="venue-column"><span class="venue-tag">JSS<time>2026</time></span></div>
-      <article><h3><a href="https://scholar.google.com/scholar?q=%22Demystifying%20performance%20bugs%20in%20large-scale%20infrastructure%20software%3A%20A%20comprehensive%20study%20on%20distribution%2C%20root%20causes%2C%20and%20detection%20in%20the%20Linux%20kernel%22" target="_blank" rel="noopener noreferrer">Demystifying performance bugs in large-scale infrastructure software: A comprehensive study on distribution, root causes, and detection in the Linux kernel</a></h3>
-      <p class="authors">Xi Huang, Shuang Li, Lianyu Zheng, Ziyi Yin, Jinfu Chen, <strong>Derui Zhu</strong>, Jifeng Xuan</p><p class="venue">Journal of Systems and Software, 2026.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking">CCF-B</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://scholar.google.com/scholar?q=%22Demystifying%20performance%20bugs%20in%20large-scale%20infrastructure%20software%3A%20A%20comprehensive%20study%20on%20distribution%2C%20root%20causes%2C%20and%20detection%20in%20the%20Linux%20kernel%22" target="_blank" rel="noopener noreferrer">Scholar</a><button class="paper-link bibtex-button js-only" type="button" data-citation="linux-performance" aria-label="BibTeX for Demystifying performance bugs in large-scale infrastructure software: A comprehensive study on distribution, root causes, and detection in the Linux kernel">BibTeX</button></div></article></li>
-<li class="publication" id="paper-llm-as-a-critique" data-year="2025" data-selected="true">
-      <div class="venue-column"><span class="venue-tag">NeurIPS<time>2025</time></span></div>
-      <article><h3><a href="https://papers.nips.cc/paper_files/paper/2025/hash/9c7354a9db7965601e670d3cd687c785-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">More Than Just Functional: LLM-as-a-Critique for Efficient Code Generation</a></h3>
-      <p class="authors"><strong>Derui Zhu</strong>, Dingfan Chen, Jinfu Chen, Jens Grossklags, Alexander Pretschner, Weiyi Shang</p><p class="venue">Advances in Neural Information Processing Systems (NeurIPS), 2025.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking">CCF-A</span> <span class="ranking-badge ranking-core" title="CORE 2023 venue ranking">CORE A*</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://papers.nips.cc/paper_files/paper/2025/hash/9c7354a9db7965601e670d3cd687c785-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Paper</a><button class="paper-link bibtex-button js-only" type="button" data-citation="llm-as-a-critique" aria-label="BibTeX for More Than Just Functional: LLM-as-a-Critique for Efficient Code Generation">BibTeX</button></div></article></li>
-<li class="publication" id="paper-hd-ndes" data-year="2025" data-selected="true">
-      <div class="venue-column"><span class="venue-tag">ACL<time>2025</time></span></div>
-      <article><h3><a href="https://aclanthology.org/2025.acl-long.309/" target="_blank" rel="noopener noreferrer">HD-NDEs: Neural Differential Equations for Hallucination Detection in LLMs</a></h3>
-      <p class="authors">Qing Li, Jiahui Geng, Zongxiong Chen, <strong>Derui Zhu</strong>, Yuxia Wang, Congbo Ma, Chenyang Lyu, Fakhri Karray</p><p class="venue">Annual Meeting of the Association for Computational Linguistics (ACL), 2025.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking">CCF-A</span> <span class="ranking-badge ranking-core" title="CORE 2023 venue ranking">CORE A*</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://aclanthology.org/2025.acl-long.309/" target="_blank" rel="noopener noreferrer">Paper</a><button class="paper-link bibtex-button js-only" type="button" data-citation="hd-ndes" aria-label="BibTeX for HD-NDEs: Neural Differential Equations for Hallucination Detection in LLMs">BibTeX</button><span class="recognition"><span aria-hidden="true">✧</span> Oral</span></div></article></li>
-<li class="publication" id="paper-internal-activation" data-year="2025" data-selected="true">
-      <div class="venue-column"><span class="venue-tag">AAAI<time>2025</time></span></div>
-      <article><h3><a href="https://scholar.google.com/scholar?q=%22Internal%20Activation%20Revision%3A%20Safeguarding%20Vision%20Language%20Models%20without%20Parameter%20Update%22" target="_blank" rel="noopener noreferrer">Internal Activation Revision: Safeguarding Vision Language Models without Parameter Update</a></h3>
-      <p class="authors">Qing Li, Jiahui Geng, <strong>Derui Zhu</strong>, Zongxiong Chen, Kun Song, Lei Ma, Fakhri Karray</p><p class="venue">AAAI Conference on Artificial Intelligence, 2025.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking">CCF-A</span> <span class="ranking-badge ranking-core" title="CORE 2023 venue ranking">CORE A*</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://scholar.google.com/scholar?q=%22Internal%20Activation%20Revision%3A%20Safeguarding%20Vision%20Language%20Models%20without%20Parameter%20Update%22" target="_blank" rel="noopener noreferrer">Scholar</a><button class="paper-link bibtex-button js-only" type="button" data-citation="internal-activation" aria-label="BibTeX for Internal Activation Revision: Safeguarding Vision Language Models without Parameter Update">BibTeX</button><span class="recognition"><span aria-hidden="true">✧</span> Oral</span></div></article></li>
-<li class="publication" id="paper-privauditor" data-year="2024" data-selected="true">
-      <div class="venue-column"><span class="venue-tag">NeurIPS<time>2024</time></span></div>
-      <article><h3><a href="https://openreview.net/forum?id=VpkfxuVXwx" target="_blank" rel="noopener noreferrer">PrivAuditor: Benchmarking Data Protection Vulnerabilities in LLM Adaptation Techniques</a></h3>
-      <p class="authors"><strong>Derui Zhu</strong>, Dingfan Chen, Xiongfei Wu, Jiahui Geng, Zhuo Li, Jens Grossklags, Lei Ma</p><p class="venue">Advances in Neural Information Processing Systems (NeurIPS), 2024.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking">CCF-A</span> <span class="ranking-badge ranking-core" title="CORE 2023 venue ranking">CORE A*</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://openreview.net/forum?id=VpkfxuVXwx" target="_blank" rel="noopener noreferrer">Paper</a><a class="paper-link" href="https://github.com/yKvD89Sri8/PrivAuditor" target="_blank" rel="noopener noreferrer">Code</a><button class="paper-link bibtex-button js-only" type="button" data-citation="privauditor" aria-label="BibTeX for PrivAuditor: Benchmarking Data Protection Vulnerabilities in LLM Adaptation Techniques">BibTeX</button><span class="recognition"><span aria-hidden="true">✧</span> Spotlight</span></div></article></li>
-<li class="publication" id="paper-pollmgraph" data-year="2024" data-selected="true">
-      <div class="venue-column"><span class="venue-tag">NAACL<time>2024</time></span></div>
-      <article><h3><a href="https://arxiv.org/abs/2404.04722" target="_blank" rel="noopener noreferrer">PoLLMgraph: Unraveling Hallucinations in Large Language Models via State Transition Dynamics</a></h3>
-      <p class="authors"><strong>Derui Zhu</strong>, Dingfan Chen, Qing Li, Zongxiong Chen, Lei Ma, Jens Grossklags, Mario Fritz</p><p class="venue">Findings of the Association for Computational Linguistics: NAACL, 2024.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking (parent-conference rank for Findings)">CCF-B</span> <span class="ranking-badge ranking-core" title="CORE 2023 venue ranking (parent-conference rank for Findings)">CORE A</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://arxiv.org/abs/2404.04722" target="_blank" rel="noopener noreferrer">Paper</a><a class="paper-link" href="https://github.com/hitum-dev/PoLLMGraph-NAACL" target="_blank" rel="noopener noreferrer">Code</a><button class="paper-link bibtex-button js-only" type="button" data-citation="pollmgraph" aria-label="BibTeX for PoLLMgraph: Unraveling Hallucinations in Large Language Models via State Transition Dynamics">BibTeX</button></div></article></li>
-<li class="publication" id="paper-vfl-data-protection" data-year="2024" data-selected="true">
-      <div class="venue-column"><span class="venue-tag">TIFS<time>2024</time></span></div>
-      <article><h3><a href="https://scholar.google.com/scholar?q=%22Vulnerabilities%20of%20Data%20Protection%20in%20Vertical%20Federated%20Learning%20Training%3A%20A%20Comprehensive%20Analysis%22" target="_blank" rel="noopener noreferrer">Vulnerabilities of Data Protection in Vertical Federated Learning Training: A Comprehensive Analysis</a></h3>
-      <p class="authors"><strong>Derui Zhu</strong>, Jinfu Chen, Xuebing Zhou, Weiyi Shang, Ahmed E. Hassan, Jens Grossklags</p><p class="venue">IEEE Transactions on Information Forensics and Security, 2024.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking">CCF-A</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://scholar.google.com/scholar?q=%22Vulnerabilities%20of%20Data%20Protection%20in%20Vertical%20Federated%20Learning%20Training%3A%20A%20Comprehensive%20Analysis%22" target="_blank" rel="noopener noreferrer">Scholar</a><button class="paper-link bibtex-button js-only" type="button" data-citation="vfl-data-protection" aria-label="BibTeX for Vulnerabilities of Data Protection in Vertical Federated Learning Training: A Comprehensive Analysis">BibTeX</button></div></article></li>
-<li class="publication" id="paper-vfl-randomness" data-year="2024" data-selected="false">
-      <div class="venue-column"><span class="venue-tag">ESORICS<time>2024</time></span></div>
-      <article><h3><a href="https://scholar.google.com/scholar?q=%22Exploiting%20Internal%20Randomness%20for%20Privacy%20in%20Vertical%20Federated%20Learning%22" target="_blank" rel="noopener noreferrer">Exploiting Internal Randomness for Privacy in Vertical Federated Learning</a></h3>
-      <p class="authors">Yulian Sun, Li Duan, Ricardo Mendes, <strong>Derui Zhu</strong>, Yue Xia, Yong Li, Asja Fischer</p><p class="venue">European Symposium on Research in Computer Security (ESORICS), 2024.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking">CCF-B</span> <span class="ranking-badge ranking-core" title="CORE 2023 venue ranking">CORE A</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://scholar.google.com/scholar?q=%22Exploiting%20Internal%20Randomness%20for%20Privacy%20in%20Vertical%20Federated%20Learning%22" target="_blank" rel="noopener noreferrer">Scholar</a><button class="paper-link bibtex-button js-only" type="button" data-citation="vfl-randomness" aria-label="BibTeX for Exploiting Internal Randomness for Privacy in Vertical Federated Learning">BibTeX</button></div></article></li>
-<li class="publication" id="paper-luna" data-year="2024" data-selected="false">
-      <div class="venue-column"><span class="venue-tag">TSE<time>2024</time></span></div>
-      <article><h3><a href="https://scholar.google.com/scholar?q=%22LUNA%3A%20A%20Model-Based%20Universal%20Analysis%20Framework%20for%20Large%20Language%20Models%22" target="_blank" rel="noopener noreferrer">LUNA: A Model-Based Universal Analysis Framework for Large Language Models</a></h3>
-      <p class="authors">Da Song, Xuan Xie, Jiayang Song, <strong>Derui Zhu</strong>, Yuheng Huang, Felix Juefei-Xu, Lei Ma</p><p class="venue">IEEE Transactions on Software Engineering, 2024.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking">CCF-A</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://scholar.google.com/scholar?q=%22LUNA%3A%20A%20Model-Based%20Universal%20Analysis%20Framework%20for%20Large%20Language%20Models%22" target="_blank" rel="noopener noreferrer">Scholar</a><button class="paper-link bibtex-button js-only" type="button" data-citation="luna" aria-label="BibTeX for LUNA: A Model-Based Universal Analysis Framework for Large Language Models">BibTeX</button></div></article></li>
-<li class="publication" id="paper-trustworthy-distillation" data-year="2024" data-selected="false">
-      <div class="venue-column"><span class="venue-tag">IJCNN<time>2024</time></span></div>
-      <article><h3><a href="https://scholar.google.com/scholar?q=%22Towards%20Trustworthy%20Dataset%20Distillation%3A%20A%20Benchmark%20of%20Privacy%2C%20Fairness%20and%20Robustness%22" target="_blank" rel="noopener noreferrer">Towards Trustworthy Dataset Distillation: A Benchmark of Privacy, Fairness and Robustness</a></h3>
-      <p class="authors">Zongxiong Chen, Jiahui Geng, <strong>Derui Zhu</strong>, Qing Li, Sonja Schimmler, Manfred Hauswirth</p><p class="venue">International Joint Conference on Neural Networks (IJCNN), 2024.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking">CCF-C</span> <span class="ranking-badge ranking-core" title="CORE 2023 venue ranking">CORE B</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://scholar.google.com/scholar?q=%22Towards%20Trustworthy%20Dataset%20Distillation%3A%20A%20Benchmark%20of%20Privacy%2C%20Fairness%20and%20Robustness%22" target="_blank" rel="noopener noreferrer">Scholar</a><button class="paper-link bibtex-button js-only" type="button" data-citation="trustworthy-distillation" aria-label="BibTeX for Towards Trustworthy Dataset Distillation: A Benchmark of Privacy, Fairness and Robustness">BibTeX</button></div></article></li>
-<li class="publication" id="paper-reference-free" data-year="2024" data-selected="false">
-      <div class="venue-column"><span class="venue-tag">EMNLP<time>2024</time></span></div>
-      <article><h3><a href="https://scholar.google.com/scholar?q=%22Reference-free%20Hallucination%20Detection%20for%20Large%20Vision-Language%20Models%22" target="_blank" rel="noopener noreferrer">Reference-free Hallucination Detection for Large Vision-Language Models</a></h3>
-      <p class="authors">Qing Li, Jiahui Geng, Chenyang Lyu, <strong>Derui Zhu</strong>, Maxim Panov, Fakhri Karray</p><p class="venue">Findings of the Association for Computational Linguistics: EMNLP, 2024.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking (parent-conference rank for Findings)">CCF-B</span> <span class="ranking-badge ranking-core" title="CORE 2023 venue ranking (parent-conference rank for Findings)">CORE A*</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://scholar.google.com/scholar?q=%22Reference-free%20Hallucination%20Detection%20for%20Large%20Vision-Language%20Models%22" target="_blank" rel="noopener noreferrer">Scholar</a><button class="paper-link bibtex-button js-only" type="button" data-citation="reference-free" aria-label="BibTeX for Reference-free Hallucination Detection for Large Vision-Language Models">BibTeX</button></div></article></li>
-<li class="publication" id="paper-episodic-control" data-year="2023" data-selected="true">
-      <div class="venue-column"><span class="venue-tag">ICLR<time>2023</time></span></div>
-      <article><h3><a href="https://scholar.google.com/scholar?q=%22Neural%20Episodic%20Control%20with%20State%20Abstraction%22" target="_blank" rel="noopener noreferrer">Neural Episodic Control with State Abstraction</a></h3>
-      <p class="authors">Zhuo Li, <strong>Derui Zhu</strong>, Yujing Hu, Xiaofei Xie, Lei Ma, Yan Zheng, Yan Song, Yingfeng Chen, Jianjun Zhao</p><p class="venue">International Conference on Learning Representations (ICLR), 2023.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking">CCF-A</span> <span class="ranking-badge ranking-core" title="CORE 2023 venue ranking">CORE A*</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://scholar.google.com/scholar?q=%22Neural%20Episodic%20Control%20with%20State%20Abstraction%22" target="_blank" rel="noopener noreferrer">Scholar</a><button class="paper-link bibtex-button js-only" type="button" data-citation="episodic-control" aria-label="BibTeX for Neural Episodic Control with State Abstraction">BibTeX</button><span class="recognition"><span aria-hidden="true">✧</span> Spotlight</span></div></article></li>
-<li class="publication" id="paper-generative-testing" data-year="2023" data-selected="false">
-      <div class="venue-column"><span class="venue-tag">ASE<time>2023</time></span></div>
-      <article><h3><a href="https://scholar.google.com/scholar?q=%22Generative%20Model-Based%20Testing%20on%20Decision-Making%20Policies%22" target="_blank" rel="noopener noreferrer">Generative Model-Based Testing on Decision-Making Policies</a></h3>
-      <p class="authors">Zhuo Li, Xiongfei Wu, <strong>Derui Zhu</strong>, Mingfei Cheng, Siyuan Chen, Fuyuan Zhang, Xiaofei Xie, Lei Ma, Jianjun Zhao</p><p class="venue">IEEE/ACM International Conference on Automated Software Engineering (ASE), 2023.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking">CCF-A</span> <span class="ranking-badge ranking-core" title="CORE 2023 venue ranking">CORE A*</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://scholar.google.com/scholar?q=%22Generative%20Model-Based%20Testing%20on%20Decision-Making%20Policies%22" target="_blank" rel="noopener noreferrer">Scholar</a><button class="paper-link bibtex-button js-only" type="button" data-citation="generative-testing" aria-label="BibTeX for Generative Model-Based Testing on Decision-Making Policies">BibTeX</button></div></article></li>
-<li class="publication" id="paper-federated-quality" data-year="2023" data-selected="false">
-      <div class="venue-column"><span class="venue-tag">EMSE<time>2023</time></span></div>
-      <article><h3><a href="https://scholar.google.com/scholar?q=%22Towards%20Understanding%20Quality%20Challenges%20of%20the%20Federated%20Learning%3A%20A%20First%20Look%20from%20the%20Lens%20of%20Robustness%22" target="_blank" rel="noopener noreferrer">Towards Understanding Quality Challenges of the Federated Learning: A First Look from the Lens of Robustness</a></h3>
-      <p class="authors">Amin Eslami Abyane, <strong>Derui Zhu</strong>, Roberto Medeiros de Souza, Lei Ma, Hadi Hemmati</p><p class="venue">Empirical Software Engineering, 2023.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking">CCF-B</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://scholar.google.com/scholar?q=%22Towards%20Understanding%20Quality%20Challenges%20of%20the%20Federated%20Learning%3A%20A%20First%20Look%20from%20the%20Lens%20of%20Robustness%22" target="_blank" rel="noopener noreferrer">Scholar</a><button class="paper-link bibtex-button js-only" type="button" data-citation="federated-quality" aria-label="BibTeX for Towards Understanding Quality Challenges of the Federated Learning: A First Look from the Lens of Robustness">BibTeX</button><span class="recognition"><span aria-hidden="true">✧</span> ICSE 2023 Journal First</span></div></article></li>
-<li class="publication" id="paper-deepmemory" data-year="2021" data-selected="true">
-      <div class="venue-column"><span class="venue-tag">ASE<time>2021</time></span></div>
-      <article><h3><a href="https://scholar.google.com/scholar?q=%22DeepMemory%3A%20Model-based%20Memorization%20Analysis%20of%20Deep%20Neural%20Language%20Models%22" target="_blank" rel="noopener noreferrer">DeepMemory: Model-based Memorization Analysis of Deep Neural Language Models</a></h3>
-      <p class="authors"><strong>Derui Zhu</strong>, Jinfu Chen, Weiyi Shang, Xuebing Zhou, Jens Grossklags, Ahmed E. Hassan</p><p class="venue">IEEE/ACM International Conference on Automated Software Engineering (ASE), 2021.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking">CCF-A</span> <span class="ranking-badge ranking-core" title="CORE 2023 venue ranking">CORE A*</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://scholar.google.com/scholar?q=%22DeepMemory%3A%20Model-based%20Memorization%20Analysis%20of%20Deep%20Neural%20Language%20Models%22" target="_blank" rel="noopener noreferrer">Scholar</a><button class="paper-link bibtex-button js-only" type="button" data-citation="deepmemory" aria-label="BibTeX for DeepMemory: Model-based Memorization Analysis of Deep Neural Language Models">BibTeX</button></div></article></li>
-<li class="publication" id="paper-neural-hmm" data-year="2018" data-selected="false">
-      <div class="venue-column"><span class="venue-tag">ACL<time>2018</time></span></div>
-      <article><h3><a href="https://scholar.google.com/scholar?q=%22Neural%20Hidden%20Markov%20Model%20for%20Machine%20Translation%22" target="_blank" rel="noopener noreferrer">Neural Hidden Markov Model for Machine Translation</a></h3>
-      <p class="authors">Weiyue Wang, <strong>Derui Zhu</strong>, Tamer Alkhouli, Zixuan Gan, Hermann Ney</p><p class="venue">Annual Meeting of the Association for Computational Linguistics (ACL), 2018.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking">CCF-A</span> <span class="ranking-badge ranking-core" title="CORE 2023 venue ranking">CORE A*</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://scholar.google.com/scholar?q=%22Neural%20Hidden%20Markov%20Model%20for%20Machine%20Translation%22" target="_blank" rel="noopener noreferrer">Scholar</a><button class="paper-link bibtex-button js-only" type="button" data-citation="neural-hmm" aria-label="BibTeX for Neural Hidden Markov Model for Machine Translation">BibTeX</button><span class="recognition"><span aria-hidden="true">✧</span> Oral</span></div></article></li>
-<li class="publication" id="paper-hybrid-hmm" data-year="2017" data-selected="false">
-      <div class="venue-column"><span class="venue-tag">ACL<time>2017</time></span></div>
-      <article><h3><a href="https://scholar.google.com/scholar?q=%22Hybrid%20Neural%20Network%20Alignment%20and%20Lexicon%20Model%20in%20Direct%20HMM%20for%20Statistical%20Machine%20Translation%22" target="_blank" rel="noopener noreferrer">Hybrid Neural Network Alignment and Lexicon Model in Direct HMM for Statistical Machine Translation</a></h3>
-      <p class="authors">Weiyue Wang, Tamer Alkhouli, <strong>Derui Zhu</strong>, Hermann Ney</p><p class="venue">Annual Meeting of the Association for Computational Linguistics (ACL), 2017.</p>
-      <div class="publication-rankings" aria-label="Venue rankings"><span class="ranking-badge ranking-ccf" title="CCF 2026 venue ranking">CCF-A</span> <span class="ranking-badge ranking-core" title="CORE 2023 venue ranking">CORE A*</span></div>
-      <div class="paper-links"><a class="paper-link" href="https://scholar.google.com/scholar?q=%22Hybrid%20Neural%20Network%20Alignment%20and%20Lexicon%20Model%20in%20Direct%20HMM%20for%20Statistical%20Machine%20Translation%22" target="_blank" rel="noopener noreferrer">Scholar</a><button class="paper-link bibtex-button js-only" type="button" data-citation="hybrid-hmm" aria-label="BibTeX for Hybrid Neural Network Alignment and Lexicon Model in Direct HMM for Statistical Machine Translation">BibTeX</button></div></article></li></ul>
-      <div class="empty-state" id="no-results" hidden>No publications match these filters.<button type="button" id="reset-filters">Clear filters</button></div>
-      <a class="bib-download" href="assets/publications.bib" download>Download all citations (.bib) ↓</a>
-    </section>
+      <p class="pub-legend">Venue rankings: <a href="https://www.ccf.org.cn/Academic_Evaluation/By_category/" target="_blank" rel="noopener noreferrer">CCF 2026</a> and <a href="https://portal.core.edu.au/conf-ranks/?by=all&amp;page=1&amp;search=&amp;sort=arank&amp;source=CORE2023" target="_blank" rel="noopener noreferrer">CORE 2023</a>. For Findings and industry-track papers, rankings refer to the corresponding parent conference.</p>
+      <div class="pub-filter" role="group" aria-label="Publication selection">
+        <button type="button" class="btn" data-filter="selected" aria-pressed="true">Selected<span data-count="selected"></span></button>
+        <button type="button" class="btn" data-filter="all" aria-pressed="false">All<span data-count="all"></span></button>
+      </div>
+      <p id="publication-status" class="sr-only" role="status" aria-live="polite"></p>
 
-    <section class="content-section" id="education" aria-labelledby="education-heading"><h2 id="education-heading">Education</h2>
-      <ul class="compact-list">
-        <li><div><p class="entry-title">Ph.D. in Computer Science</p><p class="entry-detail">Technical University of Munich</p><p class="entry-sub">Supervisor: Prof. Jens Grossklags</p></div></li>
-        <li><div><p class="entry-title">M.Sc. in Software Systems Engineering</p><p class="entry-detail">RWTH Aachen University</p><p class="entry-sub">Supervisor: Prof. Hermann Ney</p></div></li>
-        <li><div><p class="entry-title">B.Eng. in Software Engineering</p><p class="entry-detail">Harbin Institute of Technology</p></div></li>
+      <!-- To add a paper: copy one <li class="pub"> block and give it a unique id.
+           data-selected="true" lists it under “Selected” as well as “All”.
+           Add its BibTeX entry to the #citation-data JSON at the end of this file
+           (same key as data-citation) and to assets/publications.bib. -->
+      <ul class="pub-list" data-show="selected">
+        <li class="pub" id="paper-stop-when-it-matters" data-year="2026" data-selected="true">
+          <div class="pub-meta">
+            <span class="badge">ASE</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking">CCF-A</span>
+            <span class="pub-rank" title="CORE 2023 venue ranking">CORE A*</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://scholar.google.com/scholar?q=%22Stop%20When%20It%20Matters%3A%20Detectability-Guided%20Microbenchmarking%20for%20Performance%20Regression%20Testing%22" target="_blank" rel="noopener noreferrer">Stop When It Matters: Detectability-Guided Microbenchmarking for Performance Regression Testing</a></h3>
+            <p class="pub-authors">Zongxiong Chen, <strong>Derui Zhu*</strong>, Jinfu Chen, Kundi Yao, Alexander Pretschner, Weiyi Shang, Manfred Hauswirth, Sonja Schimmler</p>
+            <p class="pub-venue">IEEE/ACM International Conference on Automated Software Engineering <strong>(ASE)</strong>, 2026.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://www.cs.cit.tum.de/sse/aktuelles/article/distinguished-paper-award-at-ase/" target="_blank" rel="noopener noreferrer">Award</a>
+              <a class="btn" href="https://zenodo.org/records/21760554" target="_blank" rel="noopener noreferrer">Artifact</a>
+              <button class="btn bibtex-button" type="button" data-citation="stop-when-it-matters" aria-label="BibTeX for Stop When It Matters: Detectability-Guided Microbenchmarking for Performance Regression Testing">BibTeX</button>
+              <span class="pub-award">ACM Distinguished Paper Award</span>
+            </div>
+            <p class="pub-footnote">* Corresponding author.</p>
+          </div>
+        </li>
+        <li class="pub" id="paper-coquir" data-year="2026" data-selected="false">
+          <div class="pub-meta">
+            <span class="badge">ACL</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking">CCF-A</span>
+            <span class="pub-rank" title="CORE 2023 venue ranking">CORE A*</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://aclanthology.org/2026.acl-long.512/" target="_blank" rel="noopener noreferrer">CoQuIR: A Comprehensive Benchmark for Code Quality-Aware Information Retrieval</a></h3>
+            <p class="pub-authors">Jiahui Geng, Fengyu Cai, Shaobo Cui, Qing Li, Liangwei Chen, Chenyang Lyu, Haonan Li, <strong>Derui Zhu</strong>, Alexander Pretschner, Heinz Koeppl, Fakhri Karray</p>
+            <p class="pub-venue">Annual Meeting of the Association for Computational Linguistics <strong>(ACL)</strong>, 2026.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://aclanthology.org/2026.acl-long.512/" target="_blank" rel="noopener noreferrer">Paper</a>
+              <a class="btn" href="https://aclanthology.org/2026.acl-long.512.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+              <a class="btn" href="https://github.com/TRUMANCFY/CoQuIR" target="_blank" rel="noopener noreferrer">Code</a>
+              <button class="btn bibtex-button" type="button" data-citation="coquir" aria-label="BibTeX for CoQuIR: A Comprehensive Benchmark for Code Quality-Aware Information Retrieval">BibTeX</button>
+              <span class="pub-award">Oral · SAC Highlight Award</span>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="paper-llm4jmh" data-year="2026" data-selected="true">
+          <div class="pub-meta">
+            <span class="badge">ICSE</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking">CCF-A</span>
+            <span class="pub-rank" title="CORE 2023 venue ranking">CORE A*</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://doi.org/10.1145/3744916.3787777" target="_blank" rel="noopener noreferrer">LLM4JMH: Studying the Use of LLMs for Generating Java Performance Microbenchmarks</a></h3>
+            <p class="pub-authors">Zongxiong Chen, <strong>Derui Zhu*</strong>, Kundi Yao, Weiyi Shang, Jinfu Chen, Jiahui Geng, Alexander Pretschner, Jens Grossklags, Manfred Hauswirth, Sonja Schimmler</p>
+            <p class="pub-venue">IEEE/ACM International Conference on Software Engineering <strong>(ICSE)</strong>, 2026.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://doi.org/10.1145/3744916.3787777" target="_blank" rel="noopener noreferrer">Paper</a>
+              <button class="btn bibtex-button" type="button" data-citation="llm4jmh" aria-label="BibTeX for LLM4JMH: Studying the Use of LLMs for Generating Java Performance Microbenchmarks">BibTeX</button>
+            </div>
+            <p class="pub-footnote">* Corresponding author.</p>
+          </div>
+        </li>
+        <li class="pub" id="paper-depwaretrans" data-year="2026" data-selected="true">
+          <div class="pub-meta">
+            <span class="badge">ASE</span>
+            <span class="pub-rank" title="CCF 2026 parent-conference ranking (Industry Showcase)">CCF-A</span>
+            <span class="pub-rank" title="CORE 2023 parent-conference ranking (Industry Showcase)">CORE A*</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://doi.org/10.1145/3832783.3834505" target="_blank" rel="noopener noreferrer">DepWareTrans: Dependency-Aware Incremental Repository Migration across Co-executable Languages</a></h3>
+            <p class="pub-authors">Sivajeet Chand, Alexander Pretschner, Steve Haupt, <strong>Derui Zhu</strong>, Sushant Kumar Pandey</p>
+            <p class="pub-venue">IEEE/ACM International Conference on Automated Software Engineering <strong>(ASE)</strong>, Industry Showcase, 2026.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://doi.org/10.1145/3832783.3834505" target="_blank" rel="noopener noreferrer">Paper</a>
+              <a class="btn" href="https://arxiv.org/abs/2608.14128" target="_blank" rel="noopener noreferrer">Preprint</a>
+              <button class="btn bibtex-button" type="button" data-citation="depwaretrans" aria-label="BibTeX for DepWareTrans: Dependency-Aware Incremental Repository Migration across Co-executable Languages">BibTeX</button>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="paper-industry-llm-migration" data-year="2026" data-selected="false">
+          <div class="pub-meta">
+            <span class="badge">ESEM</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking">CCF-B</span>
+            <span class="pub-rank" title="CORE 2023 venue ranking">CORE A</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://doi.org/10.4230/LIPIcs.ESEM.2026.85" target="_blank" rel="noopener noreferrer">Why Industry Migrates and When It Trusts LLMs: A Practitioner Survey on LLM-Assisted Software Migration</a></h3>
+            <p class="pub-authors">Sivajeet Chand, Gedeon Lenz, Patrick Funke, <strong>Derui Zhu</strong>, Alexander Pretschner</p>
+            <p class="pub-venue">International Symposium on Empirical Software Engineering and Measurement <strong>(ESEM)</strong>, 2026.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://doi.org/10.4230/LIPIcs.ESEM.2026.85" target="_blank" rel="noopener noreferrer">Paper</a>
+              <button class="btn bibtex-button" type="button" data-citation="industry-llm-migration" aria-label="BibTeX for Why Industry Migrates and When It Trusts LLMs: A Practitioner Survey on LLM-Assisted Software Migration">BibTeX</button>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="paper-legacyworld" data-year="2026" data-selected="false">
+          <div class="pub-meta">
+            <span class="badge">ICSME</span>
+            <span class="pub-rank" title="CCF 2026 parent-conference ranking (Industry Track)">CCF-B</span>
+            <span class="pub-rank" title="CORE 2023 parent-conference ranking (Industry Track)">CORE A</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://conf.researchr.org/details/icsme-2026/icsme-2026-industry-track/9/LegacyWorld-Atomicity-Aware-Evaluation-of-GUI-Agents-for-Legacy-Workflows" target="_blank" rel="noopener noreferrer">LegacyWorld: Atomicity-Aware Evaluation of GUI Agents for Legacy Workflows</a></h3>
+            <p class="pub-authors">Thilo Reintjes, Sivajeet Chand, <strong>Derui Zhu</strong>, Sushant Kumar Pandey, Alexander Pretschner</p>
+            <p class="pub-venue">IEEE International Conference on Software Maintenance and Evolution <strong>(ICSME)</strong>, Industry Track, 2026.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://conf.researchr.org/details/icsme-2026/icsme-2026-industry-track/9/LegacyWorld-Atomicity-Aware-Evaluation-of-GUI-Agents-for-Legacy-Workflows" target="_blank" rel="noopener noreferrer">Paper</a>
+              <a class="btn" href="https://arxiv.org/abs/2608.14131" target="_blank" rel="noopener noreferrer">Preprint</a>
+              <button class="btn bibtex-button" type="button" data-citation="legacyworld" aria-label="BibTeX for LegacyWorld: Atomicity-Aware Evaluation of GUI Agents for Legacy Workflows">BibTeX</button>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="paper-ipauditor" data-year="2026" data-selected="true">
+          <div class="pub-meta">
+            <span class="badge">TDSC</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking">CCF-A</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://cispa.de/en/research/publications/213087-ipauditor-privacy-violation-in-data-release-using-diffusion-based-generative-models" target="_blank" rel="noopener noreferrer">IPAuditor: Privacy Violation in Data Release Using Diffusion-based Generative Models</a></h3>
+            <p class="pub-authors"><strong>Derui Zhu</strong>, Dingfan Chen, Jens Grossklags, Lei Ma, Mario Fritz</p>
+            <p class="pub-venue">IEEE Transactions on Dependable and Secure Computing, 2026.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://cispa.de/en/research/publications/213087-ipauditor-privacy-violation-in-data-release-using-diffusion-based-generative-models" target="_blank" rel="noopener noreferrer">Publication</a>
+              <button class="btn bibtex-button" type="button" data-citation="ipauditor" aria-label="BibTeX for IPAuditor: Privacy Violation in Data Release Using Diffusion-based Generative Models">BibTeX</button>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="paper-linux-performance" data-year="2026" data-selected="false">
+          <div class="pub-meta">
+            <span class="badge">JSS</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking">CCF-B</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://scholar.google.com/scholar?q=%22Demystifying%20performance%20bugs%20in%20large-scale%20infrastructure%20software%3A%20A%20comprehensive%20study%20on%20distribution%2C%20root%20causes%2C%20and%20detection%20in%20the%20Linux%20kernel%22" target="_blank" rel="noopener noreferrer">Demystifying performance bugs in large-scale infrastructure software: A comprehensive study on distribution, root causes, and detection in the Linux kernel</a></h3>
+            <p class="pub-authors">Xi Huang, Shuang Li, Lianyu Zheng, Ziyi Yin, Jinfu Chen, <strong>Derui Zhu</strong>, Jifeng Xuan</p>
+            <p class="pub-venue">Journal of Systems and Software, 2026.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://scholar.google.com/scholar?q=%22Demystifying%20performance%20bugs%20in%20large-scale%20infrastructure%20software%3A%20A%20comprehensive%20study%20on%20distribution%2C%20root%20causes%2C%20and%20detection%20in%20the%20Linux%20kernel%22" target="_blank" rel="noopener noreferrer">Scholar</a>
+              <button class="btn bibtex-button" type="button" data-citation="linux-performance" aria-label="BibTeX for Demystifying performance bugs in large-scale infrastructure software: A comprehensive study on distribution, root causes, and detection in the Linux kernel">BibTeX</button>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="paper-llm-as-a-critique" data-year="2025" data-selected="true">
+          <div class="pub-meta">
+            <span class="badge">NeurIPS</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking">CCF-A</span>
+            <span class="pub-rank" title="CORE 2023 venue ranking">CORE A*</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://papers.nips.cc/paper_files/paper/2025/hash/9c7354a9db7965601e670d3cd687c785-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">More Than Just Functional: LLM-as-a-Critique for Efficient Code Generation</a></h3>
+            <p class="pub-authors"><strong>Derui Zhu</strong>, Dingfan Chen, Jinfu Chen, Jens Grossklags, Alexander Pretschner, Weiyi Shang</p>
+            <p class="pub-venue">Advances in Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2025.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://papers.nips.cc/paper_files/paper/2025/hash/9c7354a9db7965601e670d3cd687c785-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Paper</a>
+              <button class="btn bibtex-button" type="button" data-citation="llm-as-a-critique" aria-label="BibTeX for More Than Just Functional: LLM-as-a-Critique for Efficient Code Generation">BibTeX</button>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="paper-hd-ndes" data-year="2025" data-selected="true">
+          <div class="pub-meta">
+            <span class="badge">ACL</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking">CCF-A</span>
+            <span class="pub-rank" title="CORE 2023 venue ranking">CORE A*</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://aclanthology.org/2025.acl-long.309/" target="_blank" rel="noopener noreferrer">HD-NDEs: Neural Differential Equations for Hallucination Detection in LLMs</a></h3>
+            <p class="pub-authors">Qing Li, Jiahui Geng, Zongxiong Chen, <strong>Derui Zhu</strong>, Yuxia Wang, Congbo Ma, Chenyang Lyu, Fakhri Karray</p>
+            <p class="pub-venue">Annual Meeting of the Association for Computational Linguistics <strong>(ACL)</strong>, 2025.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://aclanthology.org/2025.acl-long.309/" target="_blank" rel="noopener noreferrer">Paper</a>
+              <button class="btn bibtex-button" type="button" data-citation="hd-ndes" aria-label="BibTeX for HD-NDEs: Neural Differential Equations for Hallucination Detection in LLMs">BibTeX</button>
+              <span class="pub-award">Oral</span>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="paper-internal-activation" data-year="2025" data-selected="true">
+          <div class="pub-meta">
+            <span class="badge">AAAI</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking">CCF-A</span>
+            <span class="pub-rank" title="CORE 2023 venue ranking">CORE A*</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://scholar.google.com/scholar?q=%22Internal%20Activation%20Revision%3A%20Safeguarding%20Vision%20Language%20Models%20without%20Parameter%20Update%22" target="_blank" rel="noopener noreferrer">Internal Activation Revision: Safeguarding Vision Language Models without Parameter Update</a></h3>
+            <p class="pub-authors">Qing Li, Jiahui Geng, <strong>Derui Zhu</strong>, Zongxiong Chen, Kun Song, Lei Ma, Fakhri Karray</p>
+            <p class="pub-venue">AAAI Conference on Artificial Intelligence, 2025.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://scholar.google.com/scholar?q=%22Internal%20Activation%20Revision%3A%20Safeguarding%20Vision%20Language%20Models%20without%20Parameter%20Update%22" target="_blank" rel="noopener noreferrer">Scholar</a>
+              <button class="btn bibtex-button" type="button" data-citation="internal-activation" aria-label="BibTeX for Internal Activation Revision: Safeguarding Vision Language Models without Parameter Update">BibTeX</button>
+              <span class="pub-award">Oral</span>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="paper-privauditor" data-year="2024" data-selected="true">
+          <div class="pub-meta">
+            <span class="badge">NeurIPS</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking">CCF-A</span>
+            <span class="pub-rank" title="CORE 2023 venue ranking">CORE A*</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://openreview.net/forum?id=VpkfxuVXwx" target="_blank" rel="noopener noreferrer">PrivAuditor: Benchmarking Data Protection Vulnerabilities in LLM Adaptation Techniques</a></h3>
+            <p class="pub-authors"><strong>Derui Zhu</strong>, Dingfan Chen, Xiongfei Wu, Jiahui Geng, Zhuo Li, Jens Grossklags, Lei Ma</p>
+            <p class="pub-venue">Advances in Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2024.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://openreview.net/forum?id=VpkfxuVXwx" target="_blank" rel="noopener noreferrer">Paper</a>
+              <a class="btn" href="https://github.com/yKvD89Sri8/PrivAuditor" target="_blank" rel="noopener noreferrer">Code</a>
+              <button class="btn bibtex-button" type="button" data-citation="privauditor" aria-label="BibTeX for PrivAuditor: Benchmarking Data Protection Vulnerabilities in LLM Adaptation Techniques">BibTeX</button>
+              <span class="pub-award">Spotlight</span>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="paper-pollmgraph" data-year="2024" data-selected="true">
+          <div class="pub-meta">
+            <span class="badge">NAACL</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking (parent-conference rank for Findings)">CCF-B</span>
+            <span class="pub-rank" title="CORE 2023 venue ranking (parent-conference rank for Findings)">CORE A</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/2404.04722" target="_blank" rel="noopener noreferrer">PoLLMgraph: Unraveling Hallucinations in Large Language Models via State Transition Dynamics</a></h3>
+            <p class="pub-authors"><strong>Derui Zhu</strong>, Dingfan Chen, Qing Li, Zongxiong Chen, Lei Ma, Jens Grossklags, Mario Fritz</p>
+            <p class="pub-venue">Findings of the Association for Computational Linguistics: NAACL, 2024.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://arxiv.org/abs/2404.04722" target="_blank" rel="noopener noreferrer">Paper</a>
+              <a class="btn" href="https://github.com/hitum-dev/PoLLMGraph-NAACL" target="_blank" rel="noopener noreferrer">Code</a>
+              <button class="btn bibtex-button" type="button" data-citation="pollmgraph" aria-label="BibTeX for PoLLMgraph: Unraveling Hallucinations in Large Language Models via State Transition Dynamics">BibTeX</button>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="paper-vfl-data-protection" data-year="2024" data-selected="true">
+          <div class="pub-meta">
+            <span class="badge">TIFS</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking">CCF-A</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://scholar.google.com/scholar?q=%22Vulnerabilities%20of%20Data%20Protection%20in%20Vertical%20Federated%20Learning%20Training%3A%20A%20Comprehensive%20Analysis%22" target="_blank" rel="noopener noreferrer">Vulnerabilities of Data Protection in Vertical Federated Learning Training: A Comprehensive Analysis</a></h3>
+            <p class="pub-authors"><strong>Derui Zhu</strong>, Jinfu Chen, Xuebing Zhou, Weiyi Shang, Ahmed E. Hassan, Jens Grossklags</p>
+            <p class="pub-venue">IEEE Transactions on Information Forensics and Security, 2024.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://scholar.google.com/scholar?q=%22Vulnerabilities%20of%20Data%20Protection%20in%20Vertical%20Federated%20Learning%20Training%3A%20A%20Comprehensive%20Analysis%22" target="_blank" rel="noopener noreferrer">Scholar</a>
+              <button class="btn bibtex-button" type="button" data-citation="vfl-data-protection" aria-label="BibTeX for Vulnerabilities of Data Protection in Vertical Federated Learning Training: A Comprehensive Analysis">BibTeX</button>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="paper-vfl-randomness" data-year="2024" data-selected="false">
+          <div class="pub-meta">
+            <span class="badge">ESORICS</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking">CCF-B</span>
+            <span class="pub-rank" title="CORE 2023 venue ranking">CORE A</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://scholar.google.com/scholar?q=%22Exploiting%20Internal%20Randomness%20for%20Privacy%20in%20Vertical%20Federated%20Learning%22" target="_blank" rel="noopener noreferrer">Exploiting Internal Randomness for Privacy in Vertical Federated Learning</a></h3>
+            <p class="pub-authors">Yulian Sun, Li Duan, Ricardo Mendes, <strong>Derui Zhu</strong>, Yue Xia, Yong Li, Asja Fischer</p>
+            <p class="pub-venue">European Symposium on Research in Computer Security <strong>(ESORICS)</strong>, 2024.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://scholar.google.com/scholar?q=%22Exploiting%20Internal%20Randomness%20for%20Privacy%20in%20Vertical%20Federated%20Learning%22" target="_blank" rel="noopener noreferrer">Scholar</a>
+              <button class="btn bibtex-button" type="button" data-citation="vfl-randomness" aria-label="BibTeX for Exploiting Internal Randomness for Privacy in Vertical Federated Learning">BibTeX</button>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="paper-luna" data-year="2024" data-selected="false">
+          <div class="pub-meta">
+            <span class="badge">TSE</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking">CCF-A</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://scholar.google.com/scholar?q=%22LUNA%3A%20A%20Model-Based%20Universal%20Analysis%20Framework%20for%20Large%20Language%20Models%22" target="_blank" rel="noopener noreferrer">LUNA: A Model-Based Universal Analysis Framework for Large Language Models</a></h3>
+            <p class="pub-authors">Da Song, Xuan Xie, Jiayang Song, <strong>Derui Zhu</strong>, Yuheng Huang, Felix Juefei-Xu, Lei Ma</p>
+            <p class="pub-venue">IEEE Transactions on Software Engineering, 2024.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://scholar.google.com/scholar?q=%22LUNA%3A%20A%20Model-Based%20Universal%20Analysis%20Framework%20for%20Large%20Language%20Models%22" target="_blank" rel="noopener noreferrer">Scholar</a>
+              <button class="btn bibtex-button" type="button" data-citation="luna" aria-label="BibTeX for LUNA: A Model-Based Universal Analysis Framework for Large Language Models">BibTeX</button>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="paper-trustworthy-distillation" data-year="2024" data-selected="false">
+          <div class="pub-meta">
+            <span class="badge">IJCNN</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking">CCF-C</span>
+            <span class="pub-rank" title="CORE 2023 venue ranking">CORE B</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://scholar.google.com/scholar?q=%22Towards%20Trustworthy%20Dataset%20Distillation%3A%20A%20Benchmark%20of%20Privacy%2C%20Fairness%20and%20Robustness%22" target="_blank" rel="noopener noreferrer">Towards Trustworthy Dataset Distillation: A Benchmark of Privacy, Fairness and Robustness</a></h3>
+            <p class="pub-authors">Zongxiong Chen, Jiahui Geng, <strong>Derui Zhu</strong>, Qing Li, Sonja Schimmler, Manfred Hauswirth</p>
+            <p class="pub-venue">International Joint Conference on Neural Networks <strong>(IJCNN)</strong>, 2024.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://scholar.google.com/scholar?q=%22Towards%20Trustworthy%20Dataset%20Distillation%3A%20A%20Benchmark%20of%20Privacy%2C%20Fairness%20and%20Robustness%22" target="_blank" rel="noopener noreferrer">Scholar</a>
+              <button class="btn bibtex-button" type="button" data-citation="trustworthy-distillation" aria-label="BibTeX for Towards Trustworthy Dataset Distillation: A Benchmark of Privacy, Fairness and Robustness">BibTeX</button>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="paper-reference-free" data-year="2024" data-selected="false">
+          <div class="pub-meta">
+            <span class="badge">EMNLP</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking (parent-conference rank for Findings)">CCF-B</span>
+            <span class="pub-rank" title="CORE 2023 venue ranking (parent-conference rank for Findings)">CORE A*</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://scholar.google.com/scholar?q=%22Reference-free%20Hallucination%20Detection%20for%20Large%20Vision-Language%20Models%22" target="_blank" rel="noopener noreferrer">Reference-free Hallucination Detection for Large Vision-Language Models</a></h3>
+            <p class="pub-authors">Qing Li, Jiahui Geng, Chenyang Lyu, <strong>Derui Zhu</strong>, Maxim Panov, Fakhri Karray</p>
+            <p class="pub-venue">Findings of the Association for Computational Linguistics: EMNLP, 2024.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://scholar.google.com/scholar?q=%22Reference-free%20Hallucination%20Detection%20for%20Large%20Vision-Language%20Models%22" target="_blank" rel="noopener noreferrer">Scholar</a>
+              <button class="btn bibtex-button" type="button" data-citation="reference-free" aria-label="BibTeX for Reference-free Hallucination Detection for Large Vision-Language Models">BibTeX</button>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="paper-episodic-control" data-year="2023" data-selected="true">
+          <div class="pub-meta">
+            <span class="badge">ICLR</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking">CCF-A</span>
+            <span class="pub-rank" title="CORE 2023 venue ranking">CORE A*</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://scholar.google.com/scholar?q=%22Neural%20Episodic%20Control%20with%20State%20Abstraction%22" target="_blank" rel="noopener noreferrer">Neural Episodic Control with State Abstraction</a></h3>
+            <p class="pub-authors">Zhuo Li, <strong>Derui Zhu</strong>, Yujing Hu, Xiaofei Xie, Lei Ma, Yan Zheng, Yan Song, Yingfeng Chen, Jianjun Zhao</p>
+            <p class="pub-venue">International Conference on Learning Representations <strong>(ICLR)</strong>, 2023.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://scholar.google.com/scholar?q=%22Neural%20Episodic%20Control%20with%20State%20Abstraction%22" target="_blank" rel="noopener noreferrer">Scholar</a>
+              <button class="btn bibtex-button" type="button" data-citation="episodic-control" aria-label="BibTeX for Neural Episodic Control with State Abstraction">BibTeX</button>
+              <span class="pub-award">Spotlight</span>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="paper-generative-testing" data-year="2023" data-selected="false">
+          <div class="pub-meta">
+            <span class="badge">ASE</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking">CCF-A</span>
+            <span class="pub-rank" title="CORE 2023 venue ranking">CORE A*</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://scholar.google.com/scholar?q=%22Generative%20Model-Based%20Testing%20on%20Decision-Making%20Policies%22" target="_blank" rel="noopener noreferrer">Generative Model-Based Testing on Decision-Making Policies</a></h3>
+            <p class="pub-authors">Zhuo Li, Xiongfei Wu, <strong>Derui Zhu</strong>, Mingfei Cheng, Siyuan Chen, Fuyuan Zhang, Xiaofei Xie, Lei Ma, Jianjun Zhao</p>
+            <p class="pub-venue">IEEE/ACM International Conference on Automated Software Engineering <strong>(ASE)</strong>, 2023.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://scholar.google.com/scholar?q=%22Generative%20Model-Based%20Testing%20on%20Decision-Making%20Policies%22" target="_blank" rel="noopener noreferrer">Scholar</a>
+              <button class="btn bibtex-button" type="button" data-citation="generative-testing" aria-label="BibTeX for Generative Model-Based Testing on Decision-Making Policies">BibTeX</button>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="paper-federated-quality" data-year="2023" data-selected="false">
+          <div class="pub-meta">
+            <span class="badge">EMSE</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking">CCF-B</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://scholar.google.com/scholar?q=%22Towards%20Understanding%20Quality%20Challenges%20of%20the%20Federated%20Learning%3A%20A%20First%20Look%20from%20the%20Lens%20of%20Robustness%22" target="_blank" rel="noopener noreferrer">Towards Understanding Quality Challenges of the Federated Learning: A First Look from the Lens of Robustness</a></h3>
+            <p class="pub-authors">Amin Eslami Abyane, <strong>Derui Zhu</strong>, Roberto Medeiros de Souza, Lei Ma, Hadi Hemmati</p>
+            <p class="pub-venue">Empirical Software Engineering, 2023.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://scholar.google.com/scholar?q=%22Towards%20Understanding%20Quality%20Challenges%20of%20the%20Federated%20Learning%3A%20A%20First%20Look%20from%20the%20Lens%20of%20Robustness%22" target="_blank" rel="noopener noreferrer">Scholar</a>
+              <button class="btn bibtex-button" type="button" data-citation="federated-quality" aria-label="BibTeX for Towards Understanding Quality Challenges of the Federated Learning: A First Look from the Lens of Robustness">BibTeX</button>
+              <span class="pub-award">ICSE 2023 Journal First</span>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="paper-deepmemory" data-year="2021" data-selected="true">
+          <div class="pub-meta">
+            <span class="badge">ASE</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking">CCF-A</span>
+            <span class="pub-rank" title="CORE 2023 venue ranking">CORE A*</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://scholar.google.com/scholar?q=%22DeepMemory%3A%20Model-based%20Memorization%20Analysis%20of%20Deep%20Neural%20Language%20Models%22" target="_blank" rel="noopener noreferrer">DeepMemory: Model-based Memorization Analysis of Deep Neural Language Models</a></h3>
+            <p class="pub-authors"><strong>Derui Zhu</strong>, Jinfu Chen, Weiyi Shang, Xuebing Zhou, Jens Grossklags, Ahmed E. Hassan</p>
+            <p class="pub-venue">IEEE/ACM International Conference on Automated Software Engineering <strong>(ASE)</strong>, 2021.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://scholar.google.com/scholar?q=%22DeepMemory%3A%20Model-based%20Memorization%20Analysis%20of%20Deep%20Neural%20Language%20Models%22" target="_blank" rel="noopener noreferrer">Scholar</a>
+              <button class="btn bibtex-button" type="button" data-citation="deepmemory" aria-label="BibTeX for DeepMemory: Model-based Memorization Analysis of Deep Neural Language Models">BibTeX</button>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="paper-neural-hmm" data-year="2018" data-selected="false">
+          <div class="pub-meta">
+            <span class="badge">ACL</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking">CCF-A</span>
+            <span class="pub-rank" title="CORE 2023 venue ranking">CORE A*</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://scholar.google.com/scholar?q=%22Neural%20Hidden%20Markov%20Model%20for%20Machine%20Translation%22" target="_blank" rel="noopener noreferrer">Neural Hidden Markov Model for Machine Translation</a></h3>
+            <p class="pub-authors">Weiyue Wang, <strong>Derui Zhu</strong>, Tamer Alkhouli, Zixuan Gan, Hermann Ney</p>
+            <p class="pub-venue">Annual Meeting of the Association for Computational Linguistics <strong>(ACL)</strong>, 2018.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://scholar.google.com/scholar?q=%22Neural%20Hidden%20Markov%20Model%20for%20Machine%20Translation%22" target="_blank" rel="noopener noreferrer">Scholar</a>
+              <button class="btn bibtex-button" type="button" data-citation="neural-hmm" aria-label="BibTeX for Neural Hidden Markov Model for Machine Translation">BibTeX</button>
+              <span class="pub-award">Oral</span>
+            </div>
+          </div>
+        </li>
+        <li class="pub" id="paper-hybrid-hmm" data-year="2017" data-selected="false">
+          <div class="pub-meta">
+            <span class="badge">ACL</span>
+            <span class="pub-rank" title="CCF 2026 venue ranking">CCF-A</span>
+            <span class="pub-rank" title="CORE 2023 venue ranking">CORE A*</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://scholar.google.com/scholar?q=%22Hybrid%20Neural%20Network%20Alignment%20and%20Lexicon%20Model%20in%20Direct%20HMM%20for%20Statistical%20Machine%20Translation%22" target="_blank" rel="noopener noreferrer">Hybrid Neural Network Alignment and Lexicon Model in Direct HMM for Statistical Machine Translation</a></h3>
+            <p class="pub-authors">Weiyue Wang, Tamer Alkhouli, <strong>Derui Zhu</strong>, Hermann Ney</p>
+            <p class="pub-venue">Annual Meeting of the Association for Computational Linguistics <strong>(ACL)</strong>, 2017.</p>
+            <div class="pub-links">
+              <a class="btn" href="https://scholar.google.com/scholar?q=%22Hybrid%20Neural%20Network%20Alignment%20and%20Lexicon%20Model%20in%20Direct%20HMM%20for%20Statistical%20Machine%20Translation%22" target="_blank" rel="noopener noreferrer">Scholar</a>
+              <button class="btn bibtex-button" type="button" data-citation="hybrid-hmm" aria-label="BibTeX for Hybrid Neural Network Alignment and Lexicon Model in Direct HMM for Statistical Machine Translation">BibTeX</button>
+            </div>
+          </div>
+        </li>
       </ul>
-      <h3 class="subsection-title">Research visits</h3><ul class="compact-list">
-        <li><div><p class="entry-title">The University of Tokyo</p><p class="entry-detail">Computer Science · Host: Prof. Lei Ma</p></div></li>
-        <li><div><p class="entry-title">University of Alberta</p><p class="entry-detail">Electrical and Computer Engineering · Host: Prof. Lei Ma</p></div></li>
+      <p class="bib-download"><a href="assets/publications.bib" download>Download all citations (.bib)</a></p>
+    </section>
+
+    <section id="students" aria-labelledby="students-heading">
+      <h2 id="students-heading">Students</h2>
+      <h3>Ph.D. students</h3>
+      <ul>
+        <li><strong>Haoyang Sun</strong></li>
+        <li><strong>Siyuan Fan</strong></li>
+      </ul>
+      <h3>Mentoring</h3>
+      <ul>
+        <li><strong>Sivajeet Chand</strong> · Ph.D. student, Technical University of Munich</li>
       </ul>
     </section>
 
-    <section class="content-section" id="awards" aria-labelledby="awards-heading"><h2 id="awards-heading">Honors &amp; awards</h2><ul class="compact-list awards-list">
-      <li><span class="date">2026</span><span><strong>ACM Distinguished Paper Award</strong> · ASE</span></li>
-      <li><span class="date">2026</span><span><strong>SAC Highlight Award</strong> · ACL</span></li>
-      <li><span class="date">2024</span><span>NeurIPS Scholar Award</span></li>
-      <li><span class="date">2023</span><span>ACM SIGSOFT CAPS Award · ASE</span></li>
-      <li><span class="date">2016</span><span>Hackathon Star · Microsoft and E.ON Energie</span></li>
-    </ul></section>
-
-    <section class="content-section" id="service" aria-labelledby="service-heading"><h2 id="service-heading">Academic service</h2>
-      <div class="service-group"><h3>Workshop organization</h3><ul class="plain-list"><li><strong>Program Co-Chair</strong> · <a href="https://conf.researchr.org/home/aiperf-2027" target="_blank" rel="noopener noreferrer">AIPerf</a>, co-located with ICSE · 2027</li></ul></div>
-      <div class="service-group"><h3>Area chair</h3><ul class="plain-list"><li><strong>NeurIPS</strong> · 2026</li><li><strong>ACL Rolling Review</strong> · 2025, 2026</li></ul></div>
-      <div class="service-group"><h3>Program committees &amp; reviewing</h3><div class="two-column"><ul class="plain-list"><li><strong>AAAI</strong> · 2023–2026</li><li><strong>ICLR</strong> · 2023–2026</li><li><strong>ICML</strong> · 2022–2025</li><li><strong>NeurIPS</strong> · 2022–2026</li><li><strong>AISTATS</strong> · 2025</li></ul><ul class="plain-list"><li><strong>ACL Rolling Review</strong> · December 2023; 2024–2026</li><li><strong>Internetware</strong>, New Ideas Track · 2024</li><li><strong>WiNLP</strong>, co-located with EMNLP · 2024</li><li><strong>ECAI</strong> · 2023</li></ul></div></div>
-      <div class="service-group"><h3>Journal reviewer</h3><ul class="plain-list"><li>IEEE Transactions on Reliability</li><li>IEEE Transactions on Information Forensics and Security</li></ul></div>
+    <section id="education" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <ul>
+        <li><strong>Ph.D. in Computer Science</strong> · Technical University of Munich <span class="detail">Supervisor: Prof. Jens Grossklags</span></li>
+        <li><strong>M.Sc. in Software Systems Engineering</strong> · RWTH Aachen University <span class="detail">Supervisor: Prof. Hermann Ney</span></li>
+        <li><strong>B.Eng. in Software Engineering</strong> · Harbin Institute of Technology</li>
+      </ul>
+      <h3>Research visits</h3>
+      <ul>
+        <li><strong>The University of Tokyo</strong> · Computer Science · Host: Prof. Lei Ma</li>
+        <li><strong>University of Alberta</strong> · Electrical and Computer Engineering · Host: Prof. Lei Ma</li>
+      </ul>
     </section>
 
-    
+    <section id="awards" aria-labelledby="awards-heading">
+      <h2 id="awards-heading">Honors &amp; awards</h2>
+      <ul>
+        <li><strong>ACM Distinguished Paper Award</strong> · ASE · 2026</li>
+        <li><strong>SAC Highlight Award</strong> · ACL · 2026</li>
+        <li>NeurIPS Scholar Award · 2024</li>
+        <li>ACM SIGSOFT CAPS Award · ASE · 2023</li>
+        <li>Hackathon Star · Microsoft and E.ON Energie · 2016</li>
+      </ul>
+    </section>
 
-    <section class="contact-block" id="contact" aria-labelledby="contact-heading"><h2 id="contact-heading">Get in touch</h2><p>Prospective Ph.D. students and research collaborators are welcome to get in touch at<br><a href="mailto:derui.zhu@rit.edu">derui.zhu@rit.edu</a>.</p><p class="contact-address">Department of Software Engineering<br>Rochester Institute of Technology · Rochester, New York, USA</p></section>
-    <footer class="page-footer"><span>© 2026 Derui Zhu · Updated November 2026</span><span>Layout inspired by <a href="https://dingfanchen.github.io/homepage/" target="_blank" rel="noopener noreferrer">Dingfan Chen</a> / <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener noreferrer">Minimal Light</a></span></footer>
+    <section id="service" aria-labelledby="service-heading">
+      <h2 id="service-heading">Academic service</h2>
+      <h3>Workshop organization</h3>
+      <ul>
+        <li><strong>Program Co-Chair</strong> · <a href="https://conf.researchr.org/home/aiperf-2027" target="_blank" rel="noopener noreferrer">AIPerf</a>, co-located with ICSE · 2027</li>
+      </ul>
+      <h3>Area chair</h3>
+      <ul>
+        <li><strong>NeurIPS</strong> · 2026</li>
+        <li><strong>ACL Rolling Review</strong> · 2025, 2026</li>
+      </ul>
+      <h3>Program committees &amp; reviewing</h3>
+      <ul>
+        <li><strong>ICSE</strong>, Software Engineering in Practice (SEIP) Track · 2027</li>
+        <li><strong>ICSE</strong>, Tool Demonstration and Data Showcase Track · 2027</li>
+        <li><strong>FSE</strong>, Industry Papers Track · 2026</li>
+        <li><strong>FSE</strong>, Ideas, Visions and Reflections Track · 2026</li>
+        <li><strong>AAAI</strong> · 2023–2026</li>
+        <li><strong>ICLR</strong> · 2023–2026</li>
+        <li><strong>ICML</strong> · 2022–2027</li>
+        <li><strong>NeurIPS</strong> · 2022–2026</li>
+        <li><strong>AISTATS</strong> · 2025–2027</li>
+        <li><strong>ACL Rolling Review</strong> · December 2023; 2024–2026</li>
+        <li><strong>Internetware</strong>, New Ideas Track · 2024</li>
+        <li><strong>WiNLP</strong>, co-located with EMNLP · 2024</li>
+        <li><strong>ECAI</strong> · 2023</li>
+      </ul>
+      <h3>Journal reviewer</h3>
+      <ul>
+        <li>IEEE Transactions on Reliability</li>
+        <li>IEEE Transactions on Information Forensics and Security</li>
+      </ul>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Get in touch</h2>
+      <p>Prospective Ph.D. students and research collaborators are welcome to get in touch at <a href="mailto:derui.zhu@rit.edu">derui.zhu@rit.edu</a>.</p>
+      <p class="address">Department of Software Engineering<br>Rochester Institute of Technology · Rochester, New York, USA</p>
+    </section>
+
+    <footer class="site-footer">
+      <p>© 2026 Derui Zhu · Updated December 2026 ·Layout inspired by <a href="https://dingfanchen.github.io/homepage/" target="_blank" rel="noopener noreferrer">Dingfan Chen</a> / <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener noreferrer">Minimal Light</a></p>
+    </footer>
+
   </main>
 </div>
-<a class="top-link" id="back-to-top" href="#top" hidden><span aria-hidden="true">↑</span> Back to top</a>
-<dialog class="citation-dialog" id="citation-dialog" aria-labelledby="citation-heading" aria-describedby="citation-title"><div class="dialog-header"><h2 id="citation-heading">BibTeX citation</h2><form method="dialog"><button type="submit" class="close-dialog" aria-label="Close citation">×</button></form></div><p class="citation-title" id="citation-title"></p><textarea id="citation-text" class="citation-text" aria-label="BibTeX citation" readonly spellcheck="false"></textarea><div class="dialog-actions"><button type="button" class="primary-button" id="copy-citation">Copy citation</button><span class="copy-status" id="copy-status" role="status" aria-live="polite"></span></div></dialog>
+
+<a class="back-to-top" id="back-to-top" href="#top" hidden>Back to Top</a>
+
+<dialog class="citation-dialog" id="citation-dialog" aria-labelledby="citation-heading" aria-describedby="citation-title">
+  <div class="dialog-header">
+    <h2 id="citation-heading">BibTeX citation</h2>
+    <form method="dialog"><button type="submit" class="close-dialog" aria-label="Close citation">×</button></form>
+  </div>
+  <p class="citation-title" id="citation-title"></p>
+  <textarea id="citation-text" class="citation-text" aria-label="BibTeX citation" readonly spellcheck="false"></textarea>
+  <div class="dialog-actions">
+    <button type="button" class="btn btn-lg" id="copy-citation">Copy citation</button>
+    <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
+  </div>
+</dialog>
+
 <script type="application/json" id="citation-data">{"stop-when-it-matters":{"title":"Stop When It Matters: Detectability-Guided Microbenchmarking for Performance Regression Testing","bibtex":"@inproceedings{stopwhenitmatters2026,\n  title = {{Stop When It Matters: Detectability-Guided Microbenchmarking for Performance Regression Testing}},\n  author = {Zongxiong Chen and Derui Zhu and Jinfu Chen and Kundi Yao and Alexander Pretschner and Weiyi Shang and Manfred Hauswirth and Sonja Schimmler},\n  booktitle = {IEEE/ACM International Conference on Automated Software Engineering (ASE)},\n  year = {2026}\n}"},"coquir":{"title":"CoQuIR: A Comprehensive Benchmark for Code Quality-Aware Information Retrieval","bibtex":"@inproceedings{coquir2026,\n  title = {{CoQuIR: A Comprehensive Benchmark for Code Quality-Aware Information Retrieval}},\n  author = {Jiahui Geng and Fengyu Cai and Shaobo Cui and Qing Li and Liangwei Chen and Chenyang Lyu and Haonan Li and Derui Zhu and Alexander Pretschner and Heinz Koeppl and Fakhri Karray},\n  booktitle = {Annual Meeting of the Association for Computational Linguistics (ACL)},\n  year = {2026},\n  url = {https://aclanthology.org/2026.acl-long.512/}\n}"},"llm4jmh":{"title":"LLM4JMH: Studying the Use of LLMs for Generating Java Performance Microbenchmarks","bibtex":"@inproceedings{llm4jmh2026,\n  title = {{LLM4JMH: Studying the Use of LLMs for Generating Java Performance Microbenchmarks}},\n  author = {Zongxiong Chen and Derui Zhu and Kundi Yao and Weiyi Shang and Jinfu Chen and Jiahui Geng and Alexander Pretschner and Jens Grossklags and Manfred Hauswirth and Sonja Schimmler},\n  booktitle = {IEEE/ACM International Conference on Software Engineering (ICSE)},\n  year = {2026},\n  url = {https://doi.org/10.1145/3744916.3787777}\n}"},"ipauditor":{"title":"IPAuditor: Privacy Violation in Data Release Using Diffusion-based Generative Models","bibtex":"@article{ipauditor2026,\n  title = {{IPAuditor: Privacy Violation in Data Release Using Diffusion-based Generative Models}},\n  author = {Derui Zhu and Dingfan Chen and Jens Grossklags and Lei Ma and Mario Fritz},\n  journal = {IEEE Transactions on Dependable and Secure Computing},\n  year = {2026},\n  url = {https://cispa.de/en/research/publications/213087-ipauditor-privacy-violation-in-data-release-using-diffusion-based-generative-models}\n}"},"linux-performance":{"title":"Demystifying performance bugs in large-scale infrastructure software: A comprehensive study on distribution, root causes, and detection in the Linux kernel","bibtex":"@article{linuxperformance2026,\n  title = {{Demystifying performance bugs in large-scale infrastructure software: A comprehensive study on distribution, root causes, and detection in the Linux kernel}},\n  author = {Xi Huang and Shuang Li and Lianyu Zheng and Ziyi Yin and Jinfu Chen and Derui Zhu and Jifeng Xuan},\n  journal = {Journal of Systems and Software},\n  year = {2026}\n}"},"llm-as-a-critique":{"title":"More Than Just Functional: LLM-as-a-Critique for Efficient Code Generation","bibtex":"@inproceedings{llmasacritique2025,\n  title = {{More Than Just Functional: LLM-as-a-Critique for Efficient Code Generation}},\n  author = {Derui Zhu and Dingfan Chen and Jinfu Chen and Jens Grossklags and Alexander Pretschner and Weiyi Shang},\n  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},\n  year = {2025},\n  url = {https://papers.nips.cc/paper_files/paper/2025/hash/9c7354a9db7965601e670d3cd687c785-Abstract-Conference.html}\n}"},"hd-ndes":{"title":"HD-NDEs: Neural Differential Equations for Hallucination Detection in LLMs","bibtex":"@inproceedings{hdndes2025,\n  title = {{HD-NDEs: Neural Differential Equations for Hallucination Detection in LLMs}},\n  author = {Qing Li and Jiahui Geng and Zongxiong Chen and Derui Zhu and Yuxia Wang and Congbo Ma and Chenyang Lyu and Fakhri Karray},\n  booktitle = {Annual Meeting of the Association for Computational Linguistics (ACL)},\n  year = {2025},\n  url = {https://aclanthology.org/2025.acl-long.309/}\n}"},"internal-activation":{"title":"Internal Activation Revision: Safeguarding Vision Language Models without Parameter Update","bibtex":"@inproceedings{internalactivation2025,\n  title = {{Internal Activation Revision: Safeguarding Vision Language Models without Parameter Update}},\n  author = {Qing Li and Jiahui Geng and Derui Zhu and Zongxiong Chen and Kun Song and Lei Ma and Fakhri Karray},\n  booktitle = {AAAI Conference on Artificial Intelligence},\n  year = {2025}\n}"},"privauditor":{"title":"PrivAuditor: Benchmarking Data Protection Vulnerabilities in LLM Adaptation Techniques","bibtex":"@inproceedings{privauditor2024,\n  title = {{PrivAuditor: Benchmarking Data Protection Vulnerabilities in LLM Adaptation Techniques}},\n  author = {Derui Zhu and Dingfan Chen and Xiongfei Wu and Jiahui Geng and Zhuo Li and Jens Grossklags and Lei Ma},\n  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},\n  year = {2024},\n  url = {https://openreview.net/forum?id=VpkfxuVXwx}\n}"},"pollmgraph":{"title":"PoLLMgraph: Unraveling Hallucinations in Large Language Models via State Transition Dynamics","bibtex":"@inproceedings{pollmgraph2024,\n  title = {{PoLLMgraph: Unraveling Hallucinations in Large Language Models via State Transition Dynamics}},\n  author = {Derui Zhu and Dingfan Chen and Qing Li and Zongxiong Chen and Lei Ma and Jens Grossklags and Mario Fritz},\n  booktitle = {Findings of the Association for Computational Linguistics: NAACL},\n  year = {2024},\n  url = {https://arxiv.org/abs/2404.04722}\n}"},"vfl-data-protection":{"title":"Vulnerabilities of Data Protection in Vertical Federated Learning Training: A Comprehensive Analysis","bibtex":"@article{vfldataprotection2024,\n  title = {{Vulnerabilities of Data Protection in Vertical Federated Learning Training: A Comprehensive Analysis}},\n  author = {Derui Zhu and Jinfu Chen and Xuebing Zhou and Weiyi Shang and Ahmed E. Hassan and Jens Grossklags},\n  journal = {IEEE Transactions on Information Forensics and Security},\n  year = {2024}\n}"},"vfl-randomness":{"title":"Exploiting Internal Randomness for Privacy in Vertical Federated Learning","bibtex":"@inproceedings{vflrandomness2024,\n  title = {{Exploiting Internal Randomness for Privacy in Vertical Federated Learning}},\n  author = {Yulian Sun and Li Duan and Ricardo Mendes and Derui Zhu and Yue Xia and Yong Li and Asja Fischer},\n  booktitle = {European Symposium on Research in Computer Security (ESORICS)},\n  year = {2024}\n}"},"luna":{"title":"LUNA: A Model-Based Universal Analysis Framework for Large Language Models","bibtex":"@article{luna2024,\n  title = {{LUNA: A Model-Based Universal Analysis Framework for Large Language Models}},\n  author = {Da Song and Xuan Xie and Jiayang Song and Derui Zhu and Yuheng Huang and Felix Juefei-Xu and Lei Ma},\n  journal = {IEEE Transactions on Software Engineering},\n  year = {2024}\n}"},"trustworthy-distillation":{"title":"Towards Trustworthy Dataset Distillation: A Benchmark of Privacy, Fairness and Robustness","bibtex":"@inproceedings{trustworthydistillation2024,\n  title = {{Towards Trustworthy Dataset Distillation: A Benchmark of Privacy, Fairness and Robustness}},\n  author = {Zongxiong Chen and Jiahui Geng and Derui Zhu and Qing Li and Sonja Schimmler and Manfred Hauswirth},\n  booktitle = {International Joint Conference on Neural Networks (IJCNN)},\n  year = {2024}\n}"},"reference-free":{"title":"Reference-free Hallucination Detection for Large Vision-Language Models","bibtex":"@inproceedings{referencefree2024,\n  title = {{Reference-free Hallucination Detection for Large Vision-Language Models}},\n  author = {Qing Li and Jiahui Geng and Chenyang Lyu and Derui Zhu and Maxim Panov and Fakhri Karray},\n  booktitle = {Findings of the Association for Computational Linguistics: EMNLP},\n  year = {2024}\n}"},"episodic-control":{"title":"Neural Episodic Control with State Abstraction","bibtex":"@inproceedings{episodiccontrol2023,\n  title = {{Neural Episodic Control with State Abstraction}},\n  author = {Zhuo Li and Derui Zhu and Yujing Hu and Xiaofei Xie and Lei Ma and Yan Zheng and Yan Song and Yingfeng Chen and Jianjun Zhao},\n  booktitle = {International Conference on Learning Representations (ICLR)},\n  year = {2023}\n}"},"generative-testing":{"title":"Generative Model-Based Testing on Decision-Making Policies","bibtex":"@inproceedings{generativetesting2023,\n  title = {{Generative Model-Based Testing on Decision-Making Policies}},\n  author = {Zhuo Li and Xiongfei Wu and Derui Zhu and Mingfei Cheng and Siyuan Chen and Fuyuan Zhang and Xiaofei Xie and Lei Ma and Jianjun Zhao},\n  booktitle = {IEEE/ACM International Conference on Automated Software Engineering (ASE)},\n  year = {2023}\n}"},"federated-quality":{"title":"Towards Understanding Quality Challenges of the Federated Learning: A First Look from the Lens of Robustness","bibtex":"@article{federatedquality2023,\n  title = {{Towards Understanding Quality Challenges of the Federated Learning: A First Look from the Lens of Robustness}},\n  author = {Amin Eslami Abyane and Derui Zhu and Roberto Medeiros de Souza and Lei Ma and Hadi Hemmati},\n  journal = {Empirical Software Engineering},\n  year = {2023}\n}"},"deepmemory":{"title":"DeepMemory: Model-based Memorization Analysis of Deep Neural Language Models","bibtex":"@inproceedings{deepmemory2021,\n  title = {{DeepMemory: Model-based Memorization Analysis of Deep Neural Language Models}},\n  author = {Derui Zhu and Jinfu Chen and Weiyi Shang and Xuebing Zhou and Jens Grossklags and Ahmed E. Hassan},\n  booktitle = {IEEE/ACM International Conference on Automated Software Engineering (ASE)},\n  year = {2021}\n}"},"neural-hmm":{"title":"Neural Hidden Markov Model for Machine Translation","bibtex":"@inproceedings{neuralhmm2018,\n  title = {{Neural Hidden Markov Model for Machine Translation}},\n  author = {Weiyue Wang and Derui Zhu and Tamer Alkhouli and Zixuan Gan and Hermann Ney},\n  booktitle = {Annual Meeting of the Association for Computational Linguistics (ACL)},\n  year = {2018}\n}"},"hybrid-hmm":{"title":"Hybrid Neural Network Alignment and Lexicon Model in Direct HMM for Statistical Machine Translation","bibtex":"@inproceedings{hybridhmm2017,\n  title = {{Hybrid Neural Network Alignment and Lexicon Model in Direct HMM for Statistical Machine Translation}},\n  author = {Weiyue Wang and Tamer Alkhouli and Derui Zhu and Hermann Ney},\n  booktitle = {Annual Meeting of the Association for Computational Linguistics (ACL)},\n  year = {2017}\n}"},"depwaretrans":{"title":"DepWareTrans: Dependency-Aware Incremental Repository Migration across Co-executable Languages","bibtex":"@inproceedings{chand2026depwaretrans,\n  title = {{DepWareTrans: Dependency-Aware Incremental Repository Migration across Co-executable Languages}},\n  author = {Sivajeet Chand and Alexander Pretschner and Steve Haupt and Derui Zhu and Sushant Kumar Pandey},\n  booktitle = {Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering (ASE), Industry Showcase},\n  year = {2026},\n  doi = {10.1145/3832783.3834505},\n  url = {https://doi.org/10.1145/3832783.3834505}\n}"},"industry-llm-migration":{"title":"Why Industry Migrates and When It Trusts LLMs: A Practitioner Survey on LLM-Assisted Software Migration","bibtex":"@inproceedings{chand2026industrymigrates,\n  title = {{Why Industry Migrates and When It Trusts LLMs: A Practitioner Survey on LLM-Assisted Software Migration}},\n  author = {Sivajeet Chand and Gedeon Lenz and Patrick Funke and Derui Zhu and Alexander Pretschner},\n  booktitle = {20th International Symposium on Empirical Software Engineering and Measurement (ESEM)},\n  year = {2026},\n  pages = {85:1--85:21},\n  doi = {10.4230/LIPIcs.ESEM.2026.85},\n  url = {https://doi.org/10.4230/LIPIcs.ESEM.2026.85}\n}"},"legacyworld":{"title":"LegacyWorld: Atomicity-Aware Evaluation of GUI Agents for Legacy Workflows","bibtex":"@inproceedings{reintjes2026legacyworld,\n  title = {{LegacyWorld: Atomicity-Aware Evaluation of GUI Agents for Legacy Workflows}},\n  author = {Thilo Reintjes and Sivajeet Chand and Derui Zhu and Sushant Kumar Pandey and Alexander Pretschner},\n  booktitle = {42nd IEEE International Conference on Software Maintenance and Evolution (ICSME), Industry Track},\n  year = {2026},\n  url = {https://arxiv.org/abs/2608.14131}\n}"}}</script>
 </body>
 </html>

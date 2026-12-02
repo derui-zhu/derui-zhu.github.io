@@ -1,22 +1,856 @@
-:root{--ink:#25343b;--heading:#173d4b;--muted:#69757b;--accent:#267187;--line:#e3e9eb;--soft:#f4f8f9;--warm:#a25a27;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;--serif:Georgia,"Times New Roman",serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:32px}body{margin:0;background:#fff;color:var(--ink);font:15px/1.75 var(--sans);border-top:4px solid var(--heading)}a{color:var(--accent);text-decoration:none;text-underline-offset:3px}a:hover{text-decoration:underline}button,input,select,textarea{font:inherit}button,a,input,select,summary,textarea{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid #69a8bb;outline-offset:4px}button{cursor:pointer}button:disabled{cursor:default}button:hover{filter:brightness(.96)}[hidden]{display:none!important}::selection{background:#dceef2}h1,h2,h3,p{margin-top:0}h1,h2{font-family:var(--serif);font-weight:700;line-height:1.25;color:var(--heading)}h1{font-size:40px;letter-spacing:-1px;margin-bottom:13px}h2{font-size:27px;letter-spacing:-.4px;margin-bottom:22px}h3{font-size:15px;line-height:1.55;margin-bottom:6px}p{margin-bottom:17px}strong{font-weight:600}svg{display:inline-block;vertical-align:middle;flex-shrink:0}.skip-link{position:absolute;left:20px;top:-70px;padding:8px 18px;background:var(--heading);color:#fff;z-index:50}.skip-link:focus{top:12px}.page{display:grid;grid-template-columns:230px minmax(0,720px);gap:72px;max-width:1102px;margin:0 auto;padding:66px 40px 40px}.profile{position:sticky;top:42px;align-self:start;text-align:center}.portrait{display:block;width:166px;height:166px;object-fit:cover;border-radius:50%;margin:0 auto 22px;border:1px solid #e8e8e8;box-shadow:0 0 0 7px #f4f6f6}.profile-name{font:700 27px/1.25 var(--serif);letter-spacing:-.4px;color:var(--heading);margin:0 0 7px}.position{font-size:14px;margin-bottom:7px}.institution{font-size:14px;line-height:1.65;margin:0 auto 12px;max-width:220px}.institution a{color:var(--ink)}.location{display:flex;justify-content:center;gap:5px;align-items:center;color:var(--muted);font-size:12px;margin-bottom:16px}.email{font-size:13px;display:inline-flex;align-items:center;gap:7px}.profile-links{display:flex;gap:15px;justify-content:center;margin:18px 0 25px;font-size:12px;font-weight:600}.section-nav{border-top:1px solid var(--line);padding-top:18px;text-align:left;margin:0 auto;max-width:176px;display:flex;flex-direction:column;gap:2px}.section-nav a{color:var(--muted);font-size:13px;padding:5px 12px;border-left:2px solid transparent}.section-nav a:hover{color:var(--accent);text-decoration:none;background:var(--soft)}.section-nav a[aria-current="location"]{color:var(--heading);font-weight:600;border-color:var(--accent);background:var(--soft)}.side-footer{font-size:11px;color:#7d898e;letter-spacing:.03em;margin-top:25px}.intro{margin-bottom:38px}.eyebrow{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}.lead{font:21px/1.5 var(--serif);color:#526b75;margin-bottom:24px;max-width:600px}.intro p:not(.eyebrow):not(.lead){line-height:1.85}.research-topics{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12px;color:var(--accent);margin-top:23px}.research-topics span{display:inline-flex;align-items:center;gap:7px}.research-topics span::before{content:"";width:4px;height:4px;background:var(--accent);border-radius:50%}.content-section{margin-top:45px;scroll-margin-top:28px}.section-heading{display:flex;gap:18px;align-items:center;justify-content:space-between;margin-bottom:20px}.section-heading h2{margin:0}.section-heading .text-link{font-size:12px;white-space:nowrap}.news{background:#f6f9fa;padding:22px 24px;border-left:3px solid #83aeba;margin-top:30px}.news h2{font:700 17px/1.3 var(--serif);margin:0 0 14px}.news-list{padding:0;margin:0;list-style:none;display:grid;gap:9px}.news-list li{display:grid;grid-template-columns:66px 1fr;gap:12px;font-size:13px;line-height:1.65}.news-list time{font-size:11px;color:var(--muted);padding-top:2px;font-variant-numeric:tabular-nums}.news-list strong{font-weight:600}.publication-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:13px}.publication-tabs{display:flex;gap:3px}.filter-button{background:transparent;border:0;color:var(--muted);padding:7px 12px;font-size:12px;border-radius:4px}.filter-button[aria-pressed="true"]{background:var(--heading);color:white;font-weight:600}.filter-button span{opacity:.7;font-size:10px;margin-left:3px}.publication-tools{display:flex;gap:8px;align-items:center}.search-wrap{display:flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:4px;padding:5px 9px;color:var(--muted)}.search-wrap input{border:0;outline:none;background:transparent;min-width:0;width:117px;color:var(--ink);font-size:12px;padding:0}.search-wrap:focus-within{border-color:var(--accent);box-shadow:0 0 0 2px #e5f0f3}.search-wrap input:focus-visible{outline:none}.year-select{border:1px solid var(--line);background:white;border-radius:4px;color:var(--ink);padding:6px;font-size:12px;max-width:105px}.publication-status{font-size:11px;color:var(--muted);margin:10px 0 0;min-height:18px}.publications-list{list-style:none;padding:0;margin:0}.publication{display:grid;grid-template-columns:73px 1fr;gap:20px;padding:24px 0;border-bottom:1px solid var(--line)}.venue-column{padding-top:2px}.venue-tag{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid #dce6e9;background:var(--soft);color:var(--heading);border-radius:4px;min-width:66px;min-height:55px;padding:7px;font-size:11px;font-weight:700;line-height:1.5}.venue-tag time{font-size:11px;color:var(--muted);font-weight:400}.publication h3{font-size:15px;font-weight:600;margin:0 0 7px;line-height:1.5}.publication h3 a{color:var(--heading)}.publication h3 a:hover{color:var(--accent)}.authors{font-size:12px;line-height:1.8;color:#69747a;margin-bottom:5px}.authors strong{color:var(--ink);font-weight:600}.venue{font-size:12px;font-style:italic;line-height:1.65;margin-bottom:8px;color:#56646b}.paper-links{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.paper-link{border:1px solid #cad9de;border-radius:3px;padding:1px 8px;background:#fff;color:var(--accent);font-size:10px;line-height:1.8;text-decoration:none;font-weight:500}.paper-link:hover{background:var(--soft);text-decoration:none}.recognition{font-size:10px;line-height:1.8;color:var(--warm);font-weight:600;display:inline-flex;gap:4px;align-items:center;margin-left:2px}.paper-note{font-size:10px;color:var(--muted);margin:9px 0 0}.empty-state{text-align:center;padding:32px 12px;color:var(--muted);font-size:13px}.empty-state button{display:block;margin:12px auto 0;background:none;border:0;color:var(--accent);text-decoration:underline}.bib-download{display:inline-block;margin-top:16px;font-size:12px}.compact-list{list-style:none;padding:0;margin:0;display:grid;gap:17px}.compact-list li{display:grid;grid-template-columns:115px 1fr;gap:20px}.compact-list .date{color:var(--muted);font-size:11px;line-height:1.7;padding-top:3px}.entry-title{font-size:14px;font-weight:600;margin:0 0 2px;color:var(--ink)}.entry-detail{font-size:13px;color:#586971;margin:0;line-height:1.7}.entry-sub{font-size:12px;color:var(--muted);margin:4px 0 0;line-height:1.65}.subsection-title{font-size:13px;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);font-weight:600;margin:27px 0 15px}.two-column{display:grid;grid-template-columns:1fr 1fr;gap:28px}.plain-list{margin:0;padding-left:17px;font-size:13px;color:#56656c}.plain-list li{padding-left:2px;margin-bottom:7px}.plain-list strong{color:var(--ink)}.awards-list{gap:13px}.awards-list li{grid-template-columns:56px 1fr;gap:20px;font-size:13px}.awards-list .date{font-size:12px}.service-group{margin-bottom:21px}.service-group h3{font-family:var(--serif);color:var(--heading);font-size:17px;margin-bottom:9px}.service-group p{font-size:13px;color:#586971;margin-bottom:5px}.service-group .plain-list{line-height:1.7}.more-details{border-top:1px solid var(--line);margin-top:22px;padding-top:15px;font-size:13px}.more-details summary{cursor:pointer;color:var(--accent);width:max-content;max-width:100%;margin-bottom:12px}.contact-block{padding-top:30px;margin-top:45px;border-top:1px solid var(--line)}.contact-block h2{margin-bottom:13px}.contact-block p{font-size:14px}.contact-address{color:var(--muted);font-size:13px!important;margin-top:10px}.page-footer{border-top:1px solid var(--line);margin-top:36px;padding-top:18px;display:flex;justify-content:space-between;gap:12px;font-size:10px;color:var(--muted);line-height:1.8}.page-footer a{color:var(--muted)}.top-link{position:fixed;right:28px;bottom:24px;display:flex;align-items:center;gap:5px;background:#fff;border:1px solid var(--line);padding:7px 11px;border-radius:4px;font-size:11px;box-shadow:0 2px 10px #173d4b08;z-index:5}.citation-dialog{width:min(660px,calc(100vw - 32px));max-height:85vh;padding:28px;border:1px solid var(--line);border-radius:8px;color:var(--ink);box-shadow:0 16px 80px #0003}.citation-dialog::backdrop{background:#142c3670;backdrop-filter:blur(2px)}.dialog-header{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-bottom:15px}.dialog-header h2{font-size:23px;margin:0}.close-dialog{font-size:23px;line-height:1;background:transparent;border:0;color:var(--muted);padding:4px 8px}.citation-title{font-size:13px;line-height:1.5;color:var(--muted)}.citation-text{width:100%;min-height:230px;background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:15px;resize:vertical;font:12px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--ink)}.dialog-actions{display:flex;align-items:center;gap:14px;margin-top:15px}.primary-button{border:0;border-radius:4px;background:var(--heading);color:#fff;padding:8px 15px;font-size:12px}.copy-status{font-size:12px;color:var(--muted)}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.js-only{display:none}.js .js-only{display:flex}.js .bibtex-button{display:inline-block}
-.opportunities{margin-top:26px;padding:19px 22px;border:1px solid #dce6e9;border-radius:4px;background:var(--soft)}.opportunities h2{font-size:18px;letter-spacing:0;margin:0 0 9px}.opportunities p{font-size:14px;margin:0}.opportunities strong{color:var(--heading)}
-.research-overview{font-size:14px;line-height:1.85;margin-bottom:24px}.research-directions{list-style:none;padding:0;margin:0;display:grid;gap:24px}.research-direction h3{font-family:var(--serif);font-size:18px;color:var(--heading);margin:0 0 7px}.research-direction>p{font-size:13px;line-height:1.75;color:#586971;margin:0 0 9px}.research-work{padding-left:19px;margin:0;display:grid;gap:8px}.research-work li{font-size:13px;line-height:1.8;padding-left:2px}.research-work strong,.research-foundations strong{color:var(--heading)}.research-citation{white-space:nowrap;font-size:12px}.research-foundations{border-top:1px solid var(--line);padding-top:17px;margin:24px 0 0;font-size:13px;line-height:1.8;color:#586971}.publication:target{background:var(--soft);outline:8px solid var(--soft);scroll-margin-top:40px}
-@media(min-width:1500px){.page{padding-top:80px}}
-@media(max-width:1050px){.page{grid-template-columns:200px minmax(0,1fr);gap:42px;padding:48px 30px}.portrait{width:150px;height:150px}.profile-name{font-size:25px}.publication-tools{flex-grow:1;justify-content:flex-end}.publication-toolbar{gap:10px}.publication-tabs{flex-shrink:0}}
-@media(max-width:760px){html{scroll-padding-top:22px}.page{display:block;padding:36px 24px 25px;max-width:700px}.profile{position:static;display:grid;grid-template-columns:108px 1fr;text-align:left;gap:0 24px;margin-bottom:36px}.portrait{grid-column:1;grid-row:1/8;width:100px;height:100px;margin:4px 0 0;box-shadow:0 0 0 5px #f4f6f6}.profile-name{font-size:26px}.position{font-size:13px;margin-bottom:3px}.institution{font-size:12px;max-width:none;margin:0 0 9px}.institution br{display:none}.location{display:none}.email{font-size:12px}.profile-links{grid-column:2;justify-content:flex-start;gap:14px;margin:10px 0 12px;font-size:11px}.section-nav{grid-column:1/-1;margin:25px 0 0;max-width:none;flex-direction:row;overflow-x:auto;padding:12px 0 8px;gap:3px;white-space:nowrap;scrollbar-width:thin}.section-nav a{font-size:12px;padding:5px 8px;border-left:0;border-bottom:2px solid transparent}.section-nav a[aria-current="location"]{border-bottom-color:var(--accent)}.side-footer{display:none}.intro .eyebrow{font-size:9px}.intro h1{font-size:34px}.lead{font-size:21px}.intro p:not(.eyebrow):not(.lead){font-size:14px}.research-topics{font-size:11px;gap:7px 14px}.content-section{margin-top:34px}h2{font-size:25px}.news{padding:20px;margin-top:26px}.news-list li{font-size:12px;grid-template-columns:57px 1fr;gap:9px}.news-list time{font-size:10px}.publication-toolbar{gap:10px}.publication-tools{justify-content:flex-start;flex-grow:0}.search-wrap input{width:112px}.publication{grid-template-columns:62px 1fr;gap:15px;padding:22px 0}.venue-tag{min-width:59px;font-size:10px;min-height:51px;padding:6px}.publication h3{font-size:14px}.authors{font-size:11px}.venue{font-size:11px}.compact-list li{grid-template-columns:100px 1fr;gap:15px}.compact-list .date{font-size:10px}.entry-title{font-size:13px}.entry-detail{font-size:12px}.entry-sub{font-size:11px}.awards-list li{grid-template-columns:44px 1fr;font-size:12px}.two-column{grid-template-columns:1fr;gap:19px}.plain-list{font-size:12px}.service-group p{font-size:12px}.page-footer{flex-direction:column;gap:4px;font-size:10px}.top-link{right:14px;bottom:14px;font-size:10px;padding:6px 8px}.citation-dialog{padding:20px}.citation-text{font-size:11px}}
-@media(max-width:390px){.page{padding-left:18px;padding-right:18px}.profile{gap:0 17px;grid-template-columns:90px 1fr}.portrait{width:85px;height:85px}.profile-name{font-size:24px}.publication{grid-template-columns:1fr;gap:9px}.venue-tag{display:inline-flex;flex-direction:row;gap:5px;min-height:0;min-width:0;padding:2px 7px}.publication-tools{width:100%}.search-wrap{flex:1}.search-wrap input{width:100%}.publication-tabs{width:100%}.section-heading{gap:8px}.section-heading .text-link{font-size:10px}.compact-list li{grid-template-columns:83px 1fr;gap:13px}.awards-list li{grid-template-columns:39px 1fr}.news{padding:16px}.news-list li{grid-template-columns:50px 1fr}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-@media print{body{border:0;font-size:11px}.page{display:block;padding:0;max-width:none}.profile,.publication-toolbar,.publication-status,.paper-links,.bib-download,.top-link,.page-footer,.news,.js-only{display:none!important}h1{font-size:26px}h2{font-size:20px}.content-section{margin-top:25px}.publication{display:grid!important;break-inside:avoid;padding:12px 0}.publication[hidden]{display:grid!important}.compact-list li{break-inside:avoid}a{color:inherit}.intro{margin-bottom:20px}.lead{font-size:17px}.contact-block{margin-top:25px}}
+/* ==========================================================================
+   Derui Zhu · academic homepage
+   --------------------------------------------------------------------------
+   The look and the palette follow Dingfan Chen's homepage
+   (https://dingfanchen.github.io/homepage/), which is built on Yaoyao Liu's
+   Minimal Light theme (https://github.com/yaoyao-liu/minimal-light).
 
-/* Education and research visits are displayed without dates. */
-#education .compact-list li{grid-template-columns:1fr;gap:0}
+    1. Fonts
+    2. Palette (light / dark)
+    3. Base typography
+    4. Layout
+    5. Profile (left column)
+    6. Sections, lists, notes
+    7. Publications
+    8. Footer, back-to-top, BibTeX dialog
+    9. Small screens
+   10. Print
+   ========================================================================== */
 
 
-/* Publication venue rankings (CCF 2026 / CORE 2023). */
-.ranking-note{font-size:11px;color:var(--muted);line-height:1.6;margin:2px 0 13px}
-.ranking-note a{color:var(--accent)}
-.publication-rankings{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 10px}
-.ranking-badge{display:inline-flex;align-items:center;white-space:nowrap;font-size:10px;font-weight:650;line-height:1.45;letter-spacing:.01em;padding:2px 7px;border:1px solid #cbdce0;border-radius:4px;background:#f3f9fa;color:#245c6b}
-.ranking-badge.ranking-core{border-color:#d9dae9;background:#f6f6fa;color:#50516d}
-@media(max-width:390px){.publication-rankings{gap:5px;margin-bottom:8px}.ranking-badge{padding:2px 6px}}
+/* 1. Fonts ------------------------------------------------------------------
+   Self-hosted, so the page makes no third-party requests.
+   Licences are in assets/fonts/.                                             */
+
+@font-face {
+  font-family: "Crimson Pro";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("fonts/crimson-pro-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Crimson Pro";
+  font-style: italic;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("fonts/crimson-pro-latin-wght-italic.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Extended Latin (e.g. č, ł, ő, ş) is only downloaded when a name needs it. */
+@font-face {
+  font-family: "Crimson Pro";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("fonts/crimson-pro-latin-ext-wght-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Crimson Pro";
+  font-style: italic;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("fonts/crimson-pro-latin-ext-wght-italic.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Ubuntu Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/ubuntu-mono-latin-400-normal.woff2") format("woff2");
+}
+
+
+/* 2. Palette ------------------------------------------------------------- */
+
+:root {
+  color-scheme: light dark;
+
+  --bg:          #ffffff;
+  --text:        #595959;  /* lists, authors, sidebar */
+  --prose:       #333333;  /* paragraphs */
+  --title:       #20212b;  /* page title (h1) */
+  --heading:     #043361;  /* section headings, name, icons */
+  --strong:      #222222;
+  --link:        #3399cc;
+  --link-hover:  #006699;
+  --badge:       #00369f;  /* venue badge, active toggle */
+  --award:       #e74d3c;  /* awards and honours on papers */
+  --muted:       #727272;
+  --rule:        #e5e5e5;
+  --button:      #000000;
+  --button-hover:#00369f;
+  --icon-hover:  #38b3f5;
+  --surface:     #f8f8f8;  /* BibTeX box */
+  --raised:      #ffffff;  /* back-to-top, dialog */
+  --raised-edge: #cccccc;
+  --highlight:   #f2f8fc;  /* paper reached through an in-page link */
+
+  --serif: "Crimson Pro", "Times New Roman", Times, serif;
+  --mono:  "Ubuntu Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+@media screen and (prefers-color-scheme: dark) {
+  :root {
+    --bg:          #20212b;
+    --text:        #dadbdf;
+    --prose:       #dddddd;
+    --title:       #3eb7f0;
+    --heading:     #3eb7f0;
+    --strong:      #eeeff0;
+    --link:        #3eb7f0;
+    --link-hover:  #9bdcf8;
+    --badge:       #00369f;
+    --award:       #e74d3c;
+    --muted:       #a4a6ae;
+    --rule:        #3b3d4b;
+    --button:      #ffffff;
+    --button-hover:#3eb7f0;
+    --icon-hover:  #043361;
+    --surface:     #292a36;
+    --raised:      #2b2c39;
+    --raised-edge: #4b4d5c;
+    --highlight:   #272f3f;
+  }
+}
+
+
+/* 3. Base typography ----------------------------------------------------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 24px;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font: 400 1rem/1.5 var(--serif);
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.1;
+}
+
+h1 {
+  margin: 0 0 20px;
+  color: var(--title);
+  font-size: 200%;
+  font-weight: 600;
+}
+
+h2 {
+  margin: 2px 0 15px;
+  color: var(--heading);
+  font-size: 157%;
+  font-weight: 500;
+}
+
+h3 {
+  margin: 0 10px;
+  color: var(--heading);
+  font-size: 100%;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+p {
+  margin: 0 0 1.2em;
+  color: var(--prose);
+  line-height: 1.6;
+  text-align: justify;
+}
+
+ul {
+  margin: 0 0 20px;
+  padding-left: 40px;
+}
+
+strong {
+  color: var(--strong);
+  font-weight: 500;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--link-hover);
+}
+
+a:focus-visible,
+button:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+
+button {
+  font: inherit;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: -60px;
+  left: 16px;
+  z-index: 10;
+  padding: 6px 14px;
+  background: var(--heading);
+  color: var(--bg);
+}
+
+.skip-link:focus {
+  top: 12px;
+  color: var(--bg);
+}
+
+
+/* 4. Layout ---------------------------------------------------------------
+   A 960px page: a 232px profile column that stays in place while the
+   650px content column scrolls.                                            */
+
+.wrapper {
+  display: grid;
+  grid-template-columns: 232px minmax(0, 650px);
+  column-gap: 40px;
+  justify-content: space-between;
+  align-items: start;
+  width: min(960px, 100% - 64px);
+  margin: 0 auto;
+}
+
+.profile {
+  position: sticky;
+  top: 0;
+  padding-top: 4em;
+  text-align: center;
+}
+
+main {
+  min-width: 0;
+  padding: 4em 0 50px;
+}
+
+/* In a very short window the profile scrolls with the page instead of being cut off. */
+@media (max-height: 480px) {
+  .profile {
+    position: static;
+  }
+}
+
+
+/* 5. Profile (left column) ------------------------------------------------ */
+
+.avatar {
+  display: block;
+  width: 140px;
+  height: 140px;
+  margin: 20px auto 29px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile p {
+  margin: 0;
+  color: var(--text);
+  line-height: 1.5;
+  text-align: center;
+}
+
+.profile .profile-name {
+  margin: 2px 0 15px;
+  color: var(--heading);
+  font-size: 157%;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.profile .profile-position {
+  font-size: 1.1rem;
+}
+
+/* "Department of Software Engineering" is a hair wider than the column;
+   give the line a little room so it stays on one line and stays centred. */
+.profile .profile-affiliation {
+  margin: 0 -12px;
+  white-space: nowrap;
+}
+
+.profile-affiliation a,
+.profile-email a {
+  color: inherit;
+}
+
+.profile-affiliation a:hover,
+.profile-email a:hover {
+  color: var(--link-hover);
+}
+
+.profile .profile-email {
+  font-family: var(--mono);
+  font-size: 0.875rem;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  color: var(--heading);
+}
+
+.social-icons a:hover {
+  background-color: var(--icon-hover);
+  color: var(--heading);
+}
+
+.social-icons svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+
+/* 6. Sections, lists, notes ------------------------------------------------ */
+
+main > section {
+  margin-bottom: 32px;
+}
+
+main > section > :last-child {
+  margin-bottom: 0;
+}
+
+.tagline {
+  margin: -8px 0 16px;
+  color: var(--text);
+  font-size: 1.1rem;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: left;
+}
+
+/* A short call-out, e.g. the note about open Ph.D. positions. */
+.note {
+  padding-left: 14px;
+  border-left: 2px solid var(--heading);
+}
+
+.indent {
+  margin: 0 10px 6px;
+}
+
+.spaced > li + li {
+  margin-top: 4px;
+}
+
+/* Avoid a lone word on the last line of a news or research item (where supported). */
+.spaced > li {
+  text-wrap: pretty;
+}
+
+.cite {
+  white-space: nowrap;
+}
+
+#contact p {
+  text-align: left;
+}
+
+.address {
+  color: var(--text);
+}
+
+/* Second line of a list item, e.g. the supervisor under a degree. */
+.detail {
+  display: block;
+}
+
+
+/* 7. Publications ---------------------------------------------------------- */
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.5em;
+  margin: 2px 0 12px;
+}
+
+.section-head h2 {
+  margin: 0;
+}
+
+.heading-links {
+  color: var(--heading);
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.pub-legend {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.45;
+  text-align: left;
+}
+
+/* Outlined buttons: paper links, Selected / All, Copy citation. */
+.btn {
+  display: inline-block;
+  margin: 0;
+  padding: 0.1rem 0.5rem;
+  border: 1px solid var(--button);
+  border-radius: 0;
+  background: transparent;
+  color: var(--button);
+  font-family: inherit;
+  font-size: 0.75rem;
+  line-height: 1.25;
+  text-decoration: none;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.btn:hover {
+  border-color: var(--button-hover);
+  color: var(--button-hover);
+}
+
+.btn[aria-pressed="true"] {
+  border-color: var(--badge);
+  background-color: var(--badge);
+  color: #ffffff;
+}
+
+/* The toggle and the BibTeX buttons need JavaScript. */
+.pub-filter,
+.bibtex-button {
+  display: none;
+}
+
+.js .pub-filter {
+  display: flex;
+  gap: 5px;
+  margin: 0 0 22px;
+}
+
+.js .bibtex-button {
+  display: inline-block;
+}
+
+.pub-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pub {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr);
+  column-gap: 20px;
+  align-items: start;
+  margin-bottom: 24px;
+  scroll-margin-top: 24px;
+}
+
+.js .pub-list[data-show="selected"] .pub[data-selected="false"] {
+  display: none;
+}
+
+.pub:target {
+  background-color: var(--highlight);
+  box-shadow: 0 0 0 8px var(--highlight);
+}
+
+.pub-meta {
+  padding-top: 4px;
+  text-align: center;
+}
+
+.badge {
+  display: block;
+  padding: 0.25em 0.4em;
+  border-radius: 0.125rem;
+  background-color: var(--badge);
+  color: #ffffff;
+  font-size: 75%;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.pub-rank {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+.badge + .pub-rank {
+  margin-top: 6px;
+}
+
+.pub-title {
+  margin: 0;
+  font-size: 100%;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.pub-body p {
+  margin: 0;
+  color: var(--text);
+  line-height: 1.5;
+  text-align: left;
+}
+
+.pub-body .pub-venue {
+  font-style: italic;
+  font-weight: 500;
+}
+
+.pub-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  margin-top: 2px;
+}
+
+.pub-award {
+  margin-left: 2px;
+  color: var(--award);
+  font-style: italic;
+  font-weight: 500;
+}
+
+.pub-body .pub-footnote {
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.bib-download {
+  font-size: 0.9375rem;
+  text-align: left;
+}
+
+
+/* 8. Footer, back-to-top, BibTeX dialog ------------------------------------ */
+
+.site-footer {
+  margin-top: 40px;
+}
+
+.site-footer p {
+  margin: 0;
+  color: var(--text);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 1;
+  width: 100px;
+  height: 30px;
+  border: 1px solid var(--raised-edge);
+  background-color: var(--raised);
+  box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.26);
+  color: var(--prose);
+  font-size: 0.9375rem;
+  line-height: 28px;
+  text-align: center;
+}
+
+.back-to-top:hover {
+  color: var(--link-hover);
+}
+
+.citation-dialog {
+  width: min(640px, 100vw - 32px);
+  max-height: 85vh;
+  padding: 22px 26px 24px;
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  background-color: var(--bg);
+  color: var(--text);
+  box-shadow: 0 16px 60px rgba(0, 0, 0, 0.3);
+}
+
+.citation-dialog::backdrop {
+  background-color: rgba(32, 33, 43, 0.5);
+}
+
+.dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+
+.dialog-header h2 {
+  margin: 0;
+}
+
+.close-dialog {
+  padding: 2px 8px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.close-dialog:hover {
+  color: var(--link-hover);
+}
+
+.citation-dialog .citation-title {
+  margin-bottom: 12px;
+  color: var(--text);
+  line-height: 1.4;
+  text-align: left;
+}
+
+.citation-text {
+  display: block;
+  width: 100%;
+  min-height: 230px;
+  padding: 8px 15px;
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  background-color: var(--surface);
+  color: var(--prose);
+  font: 0.875rem/1.5 var(--mono);
+  resize: vertical;
+}
+
+.dialog-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.btn-lg {
+  padding: 0.25rem 0.9rem;
+  font-size: 0.9375rem;
+}
+
+.copy-status {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+
+/* 9. Small screens ---------------------------------------------------------
+   One column: the profile sits above the content.                          */
+
+@media (max-width: 900px) {
+  .wrapper {
+    display: block;
+    width: auto;
+    max-width: 690px;
+    padding: 15px 20px;
+  }
+
+  .profile {
+    position: static;
+    padding: 10px 0 22px;
+  }
+
+  .avatar {
+    margin: 12px auto 20px;
+  }
+
+  main {
+    padding: 24px 0 40px;
+    border-top: 1px solid var(--rule);
+  }
+
+  main > section {
+    margin-bottom: 28px;
+  }
+
+  /* The name already appears in the profile block right above, so the page
+     title is kept for screen readers and search engines but not repeated. */
+  h1 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+
+  .tagline {
+    margin-top: 0;
+  }
+
+  .profile .profile-affiliation {
+    margin: 0;
+    white-space: normal;
+  }
+}
+
+@media (max-width: 520px) {
+  .wrapper {
+    padding: 12px 18px;
+  }
+
+  p {
+    text-align: left;
+  }
+
+  ul {
+    padding-left: 24px;
+  }
+
+  h3,
+  .indent {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .pub {
+    display: block;
+  }
+
+  .pub-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+    padding-top: 0;
+    text-align: left;
+  }
+
+  .badge {
+    display: inline-block;
+    padding: 0.25em 0.9em;
+  }
+
+  .pub-rank,
+  .badge + .pub-rank {
+    display: inline;
+    margin-top: 0;
+  }
+
+  .back-to-top {
+    right: 12px;
+    bottom: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+
+/* 10. Print ------------------------------------------------------------------ */
+
+@media print {
+  :root {
+    color-scheme: light;
+  }
+
+  body {
+    font-size: 11pt;
+  }
+
+  .wrapper {
+    display: block;
+    width: auto;
+  }
+
+  .profile {
+    position: static;
+    padding-top: 0;
+  }
+
+  main {
+    padding-top: 12pt;
+  }
+
+  .pub-filter,
+  .pub-links .btn,
+  .bib-download,
+  .back-to-top,
+  .skip-link {
+    display: none !important;
+  }
+
+  .badge {
+    border: 1px solid #000000;
+    background: none;
+    color: #000000;
+  }
+
+  /* Print every paper, not only the selected ones. */
+  .pub-list .pub {
+    display: grid !important;
+    break-inside: avoid;
+  }
+
+  a {
+    color: inherit;
+  }
+}
