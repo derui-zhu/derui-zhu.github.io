@@ -1,6 +1,6 @@
 # Derui Zhu - Academic Homepage
 
-This GitHub Pages site is published at **https://rit-trustse.github.io/**.
+This GitHub Pages site is published at **https://derui-zhu.github.io/**.
 
 Source: migrated from the existing `deruizhu` static-site repository. It is a plain static site: no build step, no external requests.
 
