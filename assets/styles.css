@@ -91,7 +91,7 @@
   --surface:     #f8f8f8;  /* BibTeX box */
   --raised:      #ffffff;  /* back-to-top, dialog */
   --raised-edge: #cccccc;
-  --highlight:   #f2f8fc;  /* paper reached through an in-page link */
+  --highlight:   #f2f8fc;  /* call-out box; paper reached through an in-page link */
 
   --serif: "Crimson Pro", "Times New Roman", Times, serif;
   --mono:  "Ubuntu Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
@@ -375,10 +375,14 @@ main > section > :last-child {
   text-align: left;
 }
 
-/* A short call-out, e.g. the note about open Ph.D. positions. */
+/* A highlighted call-out box, e.g. the note about open Ph.D. positions. */
 .note {
-  padding-left: 14px;
-  border-left: 2px solid var(--heading);
+  margin-top: 1.25em;
+  padding: 12px 16px 13px 15px;
+  border-left: 3px solid var(--heading);
+  border-radius: 0 4px 4px 0;
+  background: var(--highlight);
+  text-align: left;
 }
 
 .indent {
